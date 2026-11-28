@@ -1,6 +1,6 @@
 {
  "league": "College",
- "updated": "2026-11-27T16:12-05:00",
+ "updated": "2026-11-28T06:53-05:00",
  "season": 2026,
  "week": 13,
  "week_label": "Week 13",
@@ -253,7 +253,7 @@
   {
    "id": 401869930,
    "kickoff": "2026-11-27T15:00:00-05:00",
-   "status": "in_progress",
+   "status": "final",
    "away": "App State",
    "home": "South Alabama",
    "away_conference": "Sun Belt",
@@ -275,12 +275,15 @@
     "home_moneyline": null,
     "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 13,
+    "home": 20
+   }
   },
   {
    "id": 401856759,
    "kickoff": "2026-11-27T15:30:00-05:00",
-   "status": "in_progress",
+   "status": "final",
    "away": "Florida",
    "home": "Florida State",
    "away_conference": "SEC",
@@ -302,12 +305,15 @@
     "home_moneyline": null,
     "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 26,
+    "home": 10
+   }
   },
   {
    "id": 401862838,
    "kickoff": "2026-11-27T15:30:00-05:00",
-   "status": "in_progress",
+   "status": "final",
    "away": "Temple",
    "home": "Memphis",
    "away_conference": "American Athletic",
@@ -329,12 +335,15 @@
     "home_moneyline": null,
     "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 35,
+    "home": 31
+   }
   },
   {
    "id": 401864549,
    "kickoff": "2026-11-27T15:30:00-05:00",
-   "status": "in_progress",
+   "status": "final",
    "away": "North Dakota State",
    "home": "San Jos\u00e9 State",
    "away_conference": "Mountain West",
@@ -356,12 +365,15 @@
     "home_moneyline": null,
     "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 38,
+    "home": 31
+   }
   },
   {
    "id": 401864546,
    "kickoff": "2026-11-27T16:30:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Air Force",
    "home": "New Mexico",
    "away_conference": "Mountain West",
@@ -372,23 +384,26 @@
     "home_margin": 4.0,
     "home_win": 0.599,
     "total": 47.9,
-    "over": 0.497,
-    "home_cover": 0.497
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 7.0,
-    "home_win": 0.705,
-    "total": 42.5,
-    "over": 0.511,
-    "home_moneyline": -278.0,
-    "away_moneyline": 225.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 19,
+    "home": 42
+   }
   },
   {
    "id": 401856756,
    "kickoff": "2026-11-27T19:30:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Texas",
    "home": "Texas A&M",
    "away_conference": "SEC",
@@ -399,23 +414,26 @@
     "home_margin": -15.4,
     "home_win": 0.17,
     "total": 44.6,
-    "over": 0.495,
-    "home_cover": 0.498
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": -10.5,
-    "home_win": 0.213,
-    "total": 41.5,
-    "over": 0.5,
-    "home_moneyline": 350.0,
-    "away_moneyline": -455.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 16,
+    "home": 6
+   }
   },
   {
    "id": 401858544,
    "kickoff": "2026-11-27T19:30:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Minnesota",
    "home": "Wisconsin",
    "away_conference": "Big Ten",
@@ -426,23 +444,26 @@
     "home_margin": 7.6,
     "home_win": 0.681,
     "total": 42.4,
-    "over": 0.496,
-    "home_cover": 0.496
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 9.5,
-    "home_win": 0.741,
-    "total": 37.5,
-    "over": 0.5,
-    "home_moneyline": -340.0,
-    "away_moneyline": 270.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 5,
+    "home": 28
+   }
   },
   {
    "id": 401856880,
    "kickoff": "2026-11-27T21:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "West Virginia",
    "home": "Utah",
    "away_conference": "Big 12",
@@ -452,19 +473,22 @@
    "model": {
     "home_margin": 28.1,
     "home_win": 0.959,
-    "total": 66.9,
-    "over": 0.494,
-    "home_cover": 0.494
+    "total": 66.8,
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 25.5,
-    "home_win": 0.931,
-    "total": 65.5,
-    "over": 0.489,
-    "home_moneyline": -2800.0,
-    "away_moneyline": 1300.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 28,
+    "home": 52
+   }
   },
   {
    "id": 401856761,
@@ -487,7 +511,7 @@
     "home_margin": -3.0,
     "home_win": 0.437,
     "total": 53.5,
-    "over": 0.511,
+    "over": 0.5,
     "home_moneyline": 120.0,
     "away_moneyline": -142.0
    },
@@ -507,14 +531,14 @@
     "home_margin": 28.7,
     "home_win": 0.963,
     "total": 53.9,
-    "over": 0.493,
+    "over": 0.492,
     "home_cover": 0.493
    },
    "vegas": {
     "home_margin": 24.5,
     "home_win": 0.931,
-    "total": 53.5,
-    "over": 0.5,
+    "total": 54.5,
+    "over": 0.517,
     "home_moneyline": -2800.0,
     "away_moneyline": 1300.0
    },
@@ -622,7 +646,7 @@
     "home_margin": -3.5,
     "home_win": 0.396,
     "total": 44.5,
-    "over": 0.511,
+    "over": 0.504,
     "home_moneyline": 142.0,
     "away_moneyline": -170.0
    },
@@ -648,8 +672,8 @@
    "vegas": {
     "home_margin": -16.5,
     "home_win": 0.148,
-    "total": 54.5,
-    "over": 0.489,
+    "total": 53.5,
+    "over": 0.504,
     "home_moneyline": 550.0,
     "away_moneyline": -800.0
    },
@@ -668,7 +692,7 @@
    "model": {
     "home_margin": -4.9,
     "home_win": 0.382,
-    "total": 53.7,
+    "total": 53.6,
     "over": 0.495,
     "home_cover": 0.496
    },
@@ -700,12 +724,12 @@
     "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 2.5,
-    "home_win": 0.551,
-    "total": 53.5,
-    "over": 0.504,
-    "home_moneyline": -135.0,
-    "away_moneyline": 114.0
+    "home_margin": 1.5,
+    "home_win": 0.522,
+    "total": 52.5,
+    "over": 0.496,
+    "home_moneyline": -120.0,
+    "away_moneyline": 100.0
    },
    "final": null
   },
@@ -723,16 +747,16 @@
     "home_margin": 4.9,
     "home_win": 0.619,
     "total": 48.3,
-    "over": 0.491,
+    "over": 0.493,
     "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 2.5,
-    "home_win": 0.563,
-    "total": 50.5,
-    "over": 0.496,
-    "home_moneyline": -142.0,
-    "away_moneyline": 120.0
+    "home_margin": 3.5,
+    "home_win": 0.6,
+    "total": 48.5,
+    "over": 0.504,
+    "home_moneyline": -166.0,
+    "away_moneyline": 140.0
    },
    "final": null
   },
@@ -784,7 +808,7 @@
     "home_margin": 1.5,
     "home_win": 0.517,
     "total": 58.5,
-    "over": 0.483,
+    "over": 0.496,
     "home_moneyline": -118.0,
     "away_moneyline": -102.0
    },
@@ -804,14 +828,14 @@
     "home_margin": 2.3,
     "home_win": 0.557,
     "total": 56.0,
-    "over": 0.495,
+    "over": 0.494,
     "home_cover": 0.492
    },
    "vegas": {
     "home_margin": -3.5,
     "home_win": 0.396,
-    "total": 53.5,
-    "over": 0.511,
+    "total": 54.5,
+    "over": 0.489,
     "home_moneyline": 142.0,
     "away_moneyline": -170.0
    },
@@ -858,16 +882,16 @@
     "home_margin": 8.9,
     "home_win": 0.711,
     "total": 54.8,
-    "over": 0.496,
+    "over": 0.497,
     "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 6.0,
-    "home_win": 0.669,
-    "total": 50.5,
-    "over": 0.5,
-    "home_moneyline": -230.0,
-    "away_moneyline": 190.0
+    "home_margin": 5.5,
+    "home_win": 0.657,
+    "total": 49.5,
+    "over": 0.496,
+    "home_moneyline": -218.0,
+    "away_moneyline": 180.0
    },
    "final": null
   },
@@ -885,16 +909,16 @@
     "home_margin": -2.0,
     "home_win": 0.451,
     "total": 54.6,
-    "over": 0.497,
+    "over": 0.498,
     "home_cover": 0.498
    },
    "vegas": {
     "home_margin": 2.5,
-    "home_win": 0.532,
-    "total": 48.5,
-    "over": 0.489,
-    "home_moneyline": -125.0,
-    "away_moneyline": 105.0
+    "home_win": 0.543,
+    "total": 47.5,
+    "over": 0.504,
+    "home_moneyline": -130.0,
+    "away_moneyline": 110.0
    },
    "final": null
   },
@@ -911,15 +935,15 @@
    "model": {
     "home_margin": -0.8,
     "home_win": 0.481,
-    "total": 58.1,
-    "over": 0.496,
+    "total": 58.0,
+    "over": 0.497,
     "home_cover": 0.498
    },
    "vegas": {
     "home_margin": 4.0,
     "home_win": 0.631,
-    "total": 53.5,
-    "over": 0.483,
+    "total": 52.5,
+    "over": 0.5,
     "home_moneyline": -192.0,
     "away_moneyline": 160.0
    },
@@ -939,14 +963,14 @@
     "home_margin": -8.0,
     "home_win": 0.309,
     "total": 50.2,
-    "over": 0.495,
-    "home_cover": 0.496
+    "over": 0.496,
+    "home_cover": 0.497
    },
    "vegas": {
-    "home_margin": -5.5,
+    "home_margin": -4.5,
     "home_win": 0.363,
-    "total": 47.5,
-    "over": 0.489,
+    "total": 46.5,
+    "over": 0.5,
     "home_moneyline": 164.0,
     "away_moneyline": -198.0
    },
@@ -965,7 +989,7 @@
    "model": {
     "home_margin": 19.3,
     "home_win": 0.884,
-    "total": 57.6,
+    "total": 57.5,
     "over": 0.495,
     "home_cover": 0.494
    },
@@ -1000,7 +1024,7 @@
     "home_margin": -4.5,
     "home_win": 0.363,
     "total": 55.5,
-    "over": 0.489,
+    "over": 0.478,
     "home_moneyline": 164.0,
     "away_moneyline": -198.0
    },
@@ -1046,7 +1070,7 @@
    "model": {
     "home_margin": 12.6,
     "home_win": 0.783,
-    "total": 44.7,
+    "total": 44.6,
     "over": 0.495,
     "home_cover": 0.494
    },
@@ -1078,7 +1102,7 @@
     "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 3.5,
+    "home_margin": 3.0,
     "home_win": 0.6,
     "total": 51.5,
     "over": 0.483,
@@ -1100,17 +1124,17 @@
    "model": {
     "home_margin": -0.7,
     "home_win": 0.483,
-    "total": 43.4,
+    "total": 43.3,
     "over": 0.493,
     "home_cover": 0.492
    },
    "vegas": {
     "home_margin": -6.5,
-    "home_win": 0.325,
+    "home_win": 0.315,
     "total": 42.5,
     "over": 0.504,
-    "home_moneyline": 195.0,
-    "away_moneyline": -238.0
+    "home_moneyline": 205.0,
+    "away_moneyline": -250.0
    },
    "final": null
   },
@@ -1132,12 +1156,12 @@
     "home_cover": 0.497
    },
    "vegas": {
-    "home_margin": 3.0,
-    "home_win": 0.583,
+    "home_margin": 2.5,
+    "home_win": 0.572,
     "total": 50.5,
     "over": 0.511,
-    "home_moneyline": -155.0,
-    "away_moneyline": 130.0
+    "home_moneyline": -148.0,
+    "away_moneyline": 124.0
    },
    "final": null
   },
@@ -1154,7 +1178,7 @@
    "model": {
     "home_margin": 4.8,
     "home_win": 0.617,
-    "total": 48.7,
+    "total": 48.6,
     "over": 0.494,
     "home_cover": 0.494
    },
@@ -1189,7 +1213,7 @@
     "home_margin": 35.5,
     "home_win": 0.958,
     "total": 55.5,
-    "over": 0.483,
+    "over": 0.504,
     "home_moneyline": -8000.0,
     "away_moneyline": 2200.0
    },
@@ -1213,12 +1237,12 @@
     "home_cover": 0.495
    },
    "vegas": {
-    "home_margin": 15.5,
-    "home_win": 0.84,
+    "home_margin": 16.5,
+    "home_win": 0.852,
     "total": 55.5,
-    "over": 0.5,
-    "home_moneyline": -700.0,
-    "away_moneyline": 500.0
+    "over": 0.489,
+    "home_moneyline": -800.0,
+    "away_moneyline": 550.0
    },
    "final": null
   },
@@ -1262,7 +1286,7 @@
    "model": {
     "home_margin": -6.8,
     "home_win": 0.336,
-    "total": 56.8,
+    "total": 56.7,
     "over": 0.49,
     "home_cover": 0.495
    },
@@ -1289,7 +1313,7 @@
    "model": {
     "home_margin": -7.6,
     "home_win": 0.319,
-    "total": 53.8,
+    "total": 53.7,
     "over": 0.497,
     "home_cover": 0.495
    },
@@ -1318,10 +1342,10 @@
     "home_win": 0.622,
     "total": 50.6,
     "over": 0.496,
-    "home_cover": 0.49
+    "home_cover": 0.489
    },
    "vegas": {
-    "home_margin": -4.5,
+    "home_margin": -5.5,
     "home_win": 0.355,
     "total": 46.5,
     "over": 0.496,
@@ -1348,12 +1372,12 @@
     "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 6.5,
-    "home_win": 0.675,
+    "home_margin": 7.0,
+    "home_win": 0.7,
     "total": 44.5,
     "over": 0.489,
-    "home_moneyline": -238.0,
-    "away_moneyline": 195.0
+    "home_moneyline": -270.0,
+    "away_moneyline": 220.0
    },
    "final": null
   },
@@ -1403,11 +1427,11 @@
    },
    "vegas": {
     "home_margin": 3.0,
-    "home_win": 0.583,
+    "home_win": 0.593,
     "total": 41.5,
     "over": 0.496,
-    "home_moneyline": -155.0,
-    "away_moneyline": 130.0
+    "home_moneyline": -162.0,
+    "away_moneyline": 136.0
    },
    "final": null
   },
@@ -1424,15 +1448,15 @@
    "model": {
     "home_margin": 1.5,
     "home_win": 0.537,
-    "total": 59.2,
-    "over": 0.494,
+    "total": 59.1,
+    "over": 0.493,
     "home_cover": 0.496
    },
    "vegas": {
     "home_margin": 2.5,
     "home_win": 0.563,
-    "total": 57.5,
-    "over": 0.517,
+    "total": 58.5,
+    "over": 0.483,
     "home_moneyline": -142.0,
     "away_moneyline": 120.0
    },
@@ -1452,16 +1476,16 @@
     "home_margin": 6.1,
     "home_win": 0.648,
     "total": 56.9,
-    "over": 0.501,
+    "over": 0.502,
     "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 3.0,
-    "home_win": 0.563,
-    "total": 45.5,
-    "over": 0.489,
-    "home_moneyline": -142.0,
-    "away_moneyline": 120.0
+    "home_margin": 2.5,
+    "home_win": 0.551,
+    "total": 44.5,
+    "over": 0.511,
+    "home_moneyline": -135.0,
+    "away_moneyline": 114.0
    },
    "final": null
   },
@@ -1478,15 +1502,15 @@
    "model": {
     "home_margin": -3.1,
     "home_win": 0.423,
-    "total": 44.5,
-    "over": 0.494,
+    "total": 44.4,
+    "over": 0.495,
     "home_cover": 0.498
    },
    "vegas": {
-    "home_margin": 2.5,
+    "home_margin": 1.5,
     "home_win": 0.532,
-    "total": 42.5,
-    "over": 0.496,
+    "total": 41.5,
+    "over": 0.504,
     "home_moneyline": -125.0,
     "away_moneyline": 105.0
    },
@@ -1506,16 +1530,16 @@
     "home_margin": -3.6,
     "home_win": 0.412,
     "total": 51.0,
-    "over": 0.496,
+    "over": 0.497,
     "home_cover": 0.496
    },
    "vegas": {
     "home_margin": -2.5,
-    "home_win": 0.437,
-    "total": 46.5,
+    "home_win": 0.449,
+    "total": 45.5,
     "over": 0.5,
-    "home_moneyline": 120.0,
-    "away_moneyline": -142.0
+    "home_moneyline": 114.0,
+    "away_moneyline": -135.0
    },
    "final": null
   },
@@ -1559,17 +1583,17 @@
    "model": {
     "home_margin": 6.9,
     "home_win": 0.667,
-    "total": 64.0,
+    "total": 63.9,
     "over": 0.492,
     "home_cover": 0.495
    },
    "vegas": {
     "home_margin": 6.0,
-    "home_win": 0.669,
+    "home_win": 0.664,
     "total": 64.5,
-    "over": 0.511,
-    "home_moneyline": -230.0,
-    "away_moneyline": 190.0
+    "over": 0.517,
+    "home_moneyline": -225.0,
+    "away_moneyline": 185.0
    },
    "final": null
   },
@@ -1586,12 +1610,12 @@
    "model": {
     "home_margin": 6.9,
     "home_win": 0.666,
-    "total": 49.7,
+    "total": 49.6,
     "over": 0.495,
     "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 2.5,
+    "home_margin": 3.0,
     "home_win": 0.572,
     "total": 46.5,
     "over": 0.517,
@@ -1646,11 +1670,11 @@
    },
    "vegas": {
     "home_margin": 23.5,
-    "home_win": 0.92,
+    "home_win": 0.926,
     "total": 52.5,
     "over": 0.5,
-    "home_moneyline": -2100.0,
-    "away_moneyline": 1100.0
+    "home_moneyline": -2400.0,
+    "away_moneyline": 1200.0
    },
    "final": null
   },
@@ -1668,16 +1692,16 @@
     "home_margin": 15.7,
     "home_win": 0.834,
     "total": 51.4,
-    "over": 0.494,
+    "over": 0.493,
     "home_cover": 0.494
    },
    "vegas": {
     "home_margin": 14.5,
-    "home_win": 0.84,
-    "total": 49.5,
-    "over": 0.504,
-    "home_moneyline": -700.0,
-    "away_moneyline": 500.0
+    "home_win": 0.837,
+    "total": 50.5,
+    "over": 0.5,
+    "home_moneyline": -675.0,
+    "away_moneyline": 490.0
    },
    "final": null
   },
@@ -1750,15 +1774,15 @@
     "home_win": 0.769,
     "total": 54.4,
     "over": 0.493,
-    "home_cover": 0.493
+    "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 8.5,
-    "home_win": 0.734,
+    "home_margin": 9.5,
+    "home_win": 0.726,
     "total": 53.5,
     "over": 0.511,
-    "home_moneyline": -325.0,
-    "away_moneyline": 260.0
+    "home_moneyline": -310.0,
+    "away_moneyline": 250.0
    },
    "final": null
   },
@@ -1803,16 +1827,16 @@
     "home_margin": 5.5,
     "home_win": 0.633,
     "total": 51.5,
-    "over": 0.49,
+    "over": 0.489,
     "home_cover": 0.494
    },
    "vegas": {
     "home_margin": 3.5,
-    "home_win": 0.616,
-    "total": 55.5,
-    "over": 0.504,
-    "home_moneyline": -180.0,
-    "away_moneyline": 150.0
+    "home_win": 0.609,
+    "total": 56.5,
+    "over": 0.496,
+    "home_moneyline": -175.0,
+    "away_moneyline": 145.0
    },
    "final": null
   },
@@ -1862,11 +1886,11 @@
    },
    "vegas": {
     "home_margin": 3.0,
-    "home_win": 0.583,
+    "home_win": 0.572,
     "total": 58.5,
-    "over": 0.5,
-    "home_moneyline": -155.0,
-    "away_moneyline": 130.0
+    "over": 0.511,
+    "home_moneyline": -148.0,
+    "away_moneyline": 124.0
    },
    "final": null
   },
@@ -1883,7 +1907,7 @@
    "model": {
     "home_margin": 13.3,
     "home_win": 0.796,
-    "total": 44.1,
+    "total": 44.0,
     "over": 0.496,
     "home_cover": 0.495
    },
@@ -1900,59 +1924,59 @@
  ],
  "record": {
   "season": {
-   "games": 380,
+   "games": 388,
    "winners": {
-    "right": 260,
-    "picked": 379
+    "right": 267,
+    "picked": 387
    },
    "ats": {
-    "win": 177,
-    "loss": 189,
+    "win": 179,
+    "loss": 195,
     "push": 9
    },
    "over_under": {
-    "win": 170,
-    "loss": 201,
+    "win": 175,
+    "loss": 204,
     "push": 0
    },
    "spread_miss": {
     "model": 12.3,
-    "vegas": 11.8,
-    "games": 380
+    "vegas": 11.7,
+    "games": 388
    },
    "total_miss": {
     "model": 13.4,
     "vegas": 12.8,
-    "games": 380
+    "games": 388
    }
   },
   "weeks": [
    {
     "week": 13,
-    "games": 8,
+    "games": 16,
     "winners": {
-     "right": 7,
-     "picked": 8
+     "right": 14,
+     "picked": 16
     },
     "ats": {
-     "win": 4,
-     "loss": 3,
+     "win": 6,
+     "loss": 9,
      "push": 1
     },
     "over_under": {
-     "win": 3,
-     "loss": 4,
+     "win": 8,
+     "loss": 7,
      "push": 0
     },
     "spread_miss": {
-     "model": 5.5,
-     "vegas": 5.9,
-     "games": 8
+     "model": 8.9,
+     "vegas": 7.4,
+     "games": 16
     },
     "total_miss": {
-     "model": 13.8,
-     "vegas": 13.2,
-     "games": 8
+     "model": 14.7,
+     "vegas": 14.4,
+     "games": 16
     }
    },
    {
@@ -2126,6 +2150,214 @@
   ]
  },
  "results": [
+  {
+   "id": 401856880,
+   "week": 13,
+   "kickoff": "2026-11-27T21:00:00-05:00",
+   "away": "West Virginia",
+   "home": "Utah",
+   "final": {
+    "away": 28,
+    "home": 52
+   },
+   "model": {
+    "home_margin": 28.1,
+    "home_win": 0.959,
+    "total": 66.9
+   },
+   "vegas": {
+    "home_margin": 25.5,
+    "home_win": 0.926,
+    "total": 68.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "loss",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401858544,
+   "week": 13,
+   "kickoff": "2026-11-27T19:30:00-05:00",
+   "away": "Minnesota",
+   "home": "Wisconsin",
+   "final": {
+    "away": 5,
+    "home": 28
+   },
+   "model": {
+    "home_margin": 7.6,
+    "home_win": 0.681,
+    "total": 42.4
+   },
+   "vegas": {
+    "home_margin": 7.5,
+    "home_win": 0.722,
+    "total": 37.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "loss",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401856756,
+   "week": 13,
+   "kickoff": "2026-11-27T19:30:00-05:00",
+   "away": "Texas",
+   "home": "Texas A&M",
+   "final": {
+    "away": 16,
+    "home": 6
+   },
+   "model": {
+    "home_margin": -15.4,
+    "home_win": 0.17,
+    "total": 44.6
+   },
+   "vegas": {
+    "home_margin": -11.5,
+    "home_win": 0.213,
+    "total": 40.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "loss",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401864546,
+   "week": 13,
+   "kickoff": "2026-11-27T16:30:00-05:00",
+   "away": "Air Force",
+   "home": "New Mexico",
+   "final": {
+    "away": 19,
+    "home": 42
+   },
+   "model": {
+    "home_margin": 4.0,
+    "home_win": 0.599,
+    "total": 47.9
+   },
+   "vegas": {
+    "home_margin": 6.5,
+    "home_win": 0.691,
+    "total": 41.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401864549,
+   "week": 13,
+   "kickoff": "2026-11-27T15:30:00-05:00",
+   "away": "North Dakota State",
+   "home": "San Jos\u00e9 State",
+   "final": {
+    "away": 38,
+    "home": 31
+   },
+   "model": {
+    "home_margin": -11.7,
+    "home_win": 0.234,
+    "total": 42.1
+   },
+   "vegas": {
+    "home_margin": -8.5,
+    "home_win": 0.249,
+    "total": 40.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401862838,
+   "week": 13,
+   "kickoff": "2026-11-27T15:30:00-05:00",
+   "away": "Temple",
+   "home": "Memphis",
+   "final": {
+    "away": 35,
+    "home": 31
+   },
+   "model": {
+    "home_margin": 30.0,
+    "home_win": 0.969,
+    "total": 63.9
+   },
+   "vegas": {
+    "home_margin": 17.5,
+    "home_win": 0.868,
+    "total": 66.5
+   },
+   "winner": false,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401856759,
+   "week": 13,
+   "kickoff": "2026-11-27T15:30:00-05:00",
+   "away": "Florida",
+   "home": "Florida State",
+   "final": {
+    "away": 26,
+    "home": 10
+   },
+   "model": {
+    "home_margin": -2.7,
+    "home_win": 0.434,
+    "total": 52.1
+   },
+   "vegas": {
+    "home_margin": -6.0,
+    "home_win": 0.331,
+    "total": 53.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401869930,
+   "week": 13,
+   "kickoff": "2026-11-27T15:00:00-05:00",
+   "away": "App State",
+   "home": "South Alabama",
+   "final": {
+    "away": 13,
+    "home": 20
+   },
+   "model": {
+    "home_margin": 3.7,
+    "home_win": 0.591,
+    "total": 53.9
+   },
+   "vegas": {
+    "home_margin": 3.5,
+    "home_win": 0.6,
+    "total": 56.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
   {
    "id": 401866473,
    "week": 13,
@@ -12067,43 +12299,43 @@
    ]
   },
   "season": {
-   "games": 380,
-   "winners": 0.687,
+   "games": 388,
+   "winners": 0.691,
    "brier": 0.2,
    "margin_miss": 12.3,
    "total_miss": 13.4,
-   "vegas_margin_miss": 11.8,
+   "vegas_margin_miss": 11.7,
    "vegas_total_miss": 12.8,
    "calibration": [
     {
      "label": "50\u201360%",
-     "games": 81,
-     "predicted": 0.553,
-     "actual": 0.519
+     "games": 84,
+     "predicted": 0.554,
+     "actual": 0.536
     },
     {
      "label": "60\u201370%",
-     "games": 99,
+     "games": 100,
      "predicted": 0.657,
-     "actual": 0.606
+     "actual": 0.61
     },
     {
      "label": "70\u201380%",
-     "games": 86,
+     "games": 87,
      "predicted": 0.749,
-     "actual": 0.744
+     "actual": 0.747
     },
     {
      "label": "80\u201390%",
-     "games": 75,
+     "games": 76,
      "predicted": 0.843,
-     "actual": 0.813
+     "actual": 0.816
     },
     {
      "label": "90%+",
-     "games": 39,
-     "predicted": 0.944,
-     "actual": 0.872
+     "games": 41,
+     "predicted": 0.945,
+     "actual": 0.854
     }
    ]
   },
@@ -12170,13 +12402,13 @@
    },
    {
     "week": 13,
-    "games": 8,
+    "games": 16,
     "winners": 0.875,
-    "brier": 0.135,
-    "margin_miss": 5.5,
-    "total_miss": 13.8,
-    "vegas_margin_miss": 5.9,
-    "vegas_total_miss": 13.2
+    "brier": 0.17,
+    "margin_miss": 8.9,
+    "total_miss": 14.7,
+    "vegas_margin_miss": 7.4,
+    "vegas_total_miss": 14.4
    }
   ]
  }
