@@ -1,6 +1,6 @@
 {
  "league": "College",
- "updated": "2026-11-30T14:37-05:00",
+ "updated": "2026-12-01T11:27-05:00",
  "season": 2026,
  "week": 14,
  "week_label": "Week 14",
@@ -12,7 +12,7 @@
  "games": [
   {
    "id": 401869535,
-   "kickoff": "2026-12-04T19:00:00-05:00",
+   "kickoff": "2026-12-04T18:00:00-05:00",
    "status": "upcoming",
    "away": "Jacksonville State",
    "home": "Liberty",
@@ -21,8 +21,8 @@
    "neutral": false,
    "fbs_vs_fbs": true,
    "model": {
-    "home_margin": 16.6,
-    "home_win": 0.849,
+    "home_margin": 16.5,
+    "home_win": 0.848,
     "total": 52.1,
     "over": 0.493,
     "home_cover": 0.493
@@ -31,9 +31,36 @@
     "home_margin": 13.5,
     "home_win": 0.812,
     "total": 51.5,
-    "over": 0.517,
+    "over": 0.489,
     "home_moneyline": -550.0,
     "away_moneyline": 410.0
+   },
+   "final": null
+  },
+  {
+   "id": 401869546,
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "status": "upcoming",
+   "away": "Louisiana Tech",
+   "home": "Georgia Southern",
+   "away_conference": "Sun Belt",
+   "home_conference": "Sun Belt",
+   "neutral": false,
+   "fbs_vs_fbs": true,
+   "model": {
+    "home_margin": 11.9,
+    "home_win": 0.77,
+    "total": 52.0,
+    "over": 0.492,
+    "home_cover": 0.49
+   },
+   "vegas": {
+    "home_margin": 2.5,
+    "home_win": 0.563,
+    "total": 52.5,
+    "over": 0.504,
+    "home_moneyline": -142.0,
+    "away_moneyline": 120.0
    },
    "final": null
   },
@@ -48,19 +75,19 @@
    "neutral": true,
    "fbs_vs_fbs": true,
    "model": {
-    "home_margin": 4.4,
-    "home_win": 0.607,
+    "home_margin": 4.5,
+    "home_win": 0.611,
     "total": 62.8,
     "over": 0.494,
     "home_cover": 0.494
    },
    "vegas": {
     "home_margin": 2.5,
-    "home_win": 0.563,
+    "home_win": 0.572,
     "total": 61.5,
     "over": 0.504,
-    "home_moneyline": -142.0,
-    "away_moneyline": 120.0
+    "home_moneyline": -148.0,
+    "away_moneyline": 124.0
    },
    "final": null
   },
@@ -75,19 +102,46 @@
    "neutral": false,
    "fbs_vs_fbs": true,
    "model": {
-    "home_margin": 15.6,
-    "home_win": 0.833,
+    "home_margin": 16.2,
+    "home_win": 0.842,
     "total": 56.4,
     "over": 0.492,
     "home_cover": 0.496
    },
    "vegas": {
-    "home_margin": 16.5,
-    "home_win": 0.847,
+    "home_margin": 17.5,
+    "home_win": 0.852,
     "total": 57.5,
     "over": 0.511,
-    "home_moneyline": -750.0,
-    "away_moneyline": 525.0
+    "home_moneyline": -800.0,
+    "away_moneyline": 550.0
+   },
+   "final": null
+  },
+  {
+   "id": 401874049,
+   "kickoff": "2026-12-04T21:00:00-05:00",
+   "status": "upcoming",
+   "away": "North Dakota State",
+   "home": "New Mexico",
+   "away_conference": "Mountain West",
+   "home_conference": "Mountain West",
+   "neutral": false,
+   "fbs_vs_fbs": true,
+   "model": {
+    "home_margin": 15.3,
+    "home_win": 0.829,
+    "total": 48.6,
+    "over": 0.5,
+    "home_cover": 0.49
+   },
+   "vegas": {
+    "home_margin": 7.0,
+    "home_win": 0.71,
+    "total": 39.5,
+    "over": 0.5,
+    "home_moneyline": -285.0,
+    "away_moneyline": 230.0
    },
    "final": null
   },
@@ -112,7 +166,7 @@
     "home_margin": 3.5,
     "home_win": 0.6,
     "total": 58.5,
-    "over": 0.5,
+    "over": 0.483,
     "home_moneyline": -166.0,
     "away_moneyline": 140.0
    },
@@ -132,16 +186,97 @@
     "home_margin": -8.8,
     "home_win": 0.292,
     "total": 48.7,
-    "over": 0.492,
+    "over": 0.493,
     "home_cover": 0.496
    },
    "vegas": {
     "home_margin": -7.5,
-    "home_win": 0.282,
-    "total": 49.5,
-    "over": 0.489,
-    "home_moneyline": 240.0,
-    "away_moneyline": -298.0
+    "home_win": 0.286,
+    "total": 48.5,
+    "over": 0.504,
+    "home_moneyline": 235.0,
+    "away_moneyline": -290.0
+   },
+   "final": null
+  },
+  {
+   "id": 401869545,
+   "kickoff": "2026-12-05T16:00:00-05:00",
+   "status": "upcoming",
+   "away": "Texas",
+   "home": "Georgia",
+   "away_conference": "SEC",
+   "home_conference": "SEC",
+   "neutral": true,
+   "fbs_vs_fbs": true,
+   "model": {
+    "home_margin": 10.8,
+    "home_win": 0.748,
+    "total": 49.1,
+    "over": 0.496,
+    "home_cover": 0.494
+   },
+   "vegas": {
+    "home_margin": 9.5,
+    "home_win": 0.757,
+    "total": 44.5,
+    "over": 0.496,
+    "home_moneyline": -375.0,
+    "away_moneyline": 295.0
+   },
+   "final": null
+  },
+  {
+   "id": 401869532,
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "status": "upcoming",
+   "away": "North Texas",
+   "home": "UTSA",
+   "away_conference": "American Athletic",
+   "home_conference": "American Athletic",
+   "neutral": false,
+   "fbs_vs_fbs": true,
+   "model": {
+    "home_margin": 6.0,
+    "home_win": 0.645,
+    "total": 60.8,
+    "over": 0.497,
+    "home_cover": 0.496
+   },
+   "vegas": {
+    "home_margin": 7.5,
+    "home_win": 0.714,
+    "total": 54.5,
+    "over": 0.496,
+    "home_moneyline": -290.0,
+    "away_moneyline": 235.0
+   },
+   "final": null
+  },
+  {
+   "id": 401869534,
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "status": "upcoming",
+   "away": "Indiana",
+   "home": "UCLA",
+   "away_conference": "Big Ten",
+   "home_conference": "Big Ten",
+   "neutral": true,
+   "fbs_vs_fbs": true,
+   "model": {
+    "home_margin": -7.5,
+    "home_win": 0.322,
+    "total": 46.0,
+    "over": 0.498,
+    "home_cover": 0.491
+   },
+   "vegas": {
+    "home_margin": -14.0,
+    "home_win": 0.173,
+    "total": 38.5,
+    "over": 0.496,
+    "home_moneyline": 455.0,
+    "away_moneyline": -625.0
    },
    "final": null
   }
@@ -397,8 +532,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Hawai'i beat Sacramento State 16\u201313. The model had Hawai'i by 13.3, so it was 10.3 points off. Sacramento State did 10 points better than expected. Main reason: nothing in these stats stands out, so it came down to things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 29, against the model's 44.1 and the market's 39.5, so 15.1 fewer than the model expected. Main reason: efficiency, worth about 4 points. The offenses succeeded on 45% and 27% of their plays, which usually means about 40 points. Another 16 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401860927,
@@ -423,8 +558,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Oregon State beat Fresno State 38\u201310. The model had Oregon State by 3.3, so it was 24.7 points off. Oregon State did 25 points better than expected. Biggest reasons: finishing drives, worth about 9 points. Oregon State scored 31 points on 5 trips inside the 40, and Fresno State 10 on 5; and efficiency, worth about 8 points. Oregon State succeeded on 53% of its plays and Fresno State on 39%, which usually means Oregon State by 11.",
+   "total_review": "Total points: 48, against the model's 59.8 and the market's 57.5, so 11.8 fewer than the model expected. Main reason: nothing in these stats stands out, so it came down to things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401860928,
@@ -449,8 +584,8 @@
    "winner": false,
    "ats": "loss",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Utah State beat Texas State 37\u201331. The model had Texas State by 13.0, so it was 19.0 points off. Utah State did 19 points better than expected. Biggest reasons: efficiency, worth about 6 points. Utah State succeeded on 42% of its plays and Texas State on 47%, which usually means Texas State by 7; and defensive and return touchdowns, worth about 5 points. Utah State scored 1 on defense or special teams. Another 11 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 68, against the model's 53.1 and the market's 52.5, so 14.9 more than the model expected. Biggest reasons: big plays, worth about 19 points. The teams had 16 plays of 20+ yards; and defensive and return touchdowns, worth about 7 points. There was 1."
   },
   {
    "id": 401856874,
@@ -475,8 +610,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Houston beat Baylor 30\u201327. The model had Houston by 5.5, so it was 2.5 points off. Close: within a touchdown.",
+   "total_review": "Total points: 57, against the model's 51.6 and the market's 55.5, so 5.4 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401864548,
@@ -501,8 +636,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "UNLV beat Nevada 34\u201314. The model had UNLV by 6.1, so it was 13.9 points off. UNLV did 14 points better than expected. Main reason: efficiency, worth about 11 points. UNLV succeeded on 48% of its plays and Nevada on 33%, which usually means UNLV by 17.",
+   "total_review": "Total points: 48, against the model's 47.4 and the market's 44.5, so 0.6 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401856873,
@@ -527,8 +662,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Arizona beat Arizona State 42\u201321. The model had Arizona by 11.8, so it was 9.2 points off. Arizona did 9 points better than expected. Biggest reasons: finishing drives, worth about 7 points. Arizona scored 14 points on 2 trips inside the 40, and Arizona State 14 on 6; and turnovers, worth about 7 points. Arizona State had 2 turnovers and Arizona 0. Another 16 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 63, against the model's 54.5 and the market's 53.5, so 8.5 more than the model expected. Biggest reasons: big plays, worth about 12 points. The teams had 10 plays of 20+ yards; and defensive and return touchdowns, worth about 7 points. There was 1."
   },
   {
    "id": 401858541,
@@ -553,8 +688,8 @@
    "winner": false,
    "ats": "win",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Washington beat Oregon 33\u201327. The model had Oregon by 13.8, so it was 19.8 points off. Washington did 20 points better than expected. Main reason: efficiency, worth about 8 points. Washington succeeded on 43% of its plays and Oregon on 49%, which usually means Oregon by 5. Another 11 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 60, against the model's 53.2 and the market's 50.5, so 6.8 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401858315,
@@ -579,8 +714,8 @@
    "winner": false,
    "ats": "loss",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "California beat Pittsburgh 41\u201317. The model had Pittsburgh by 11.7, so it was 35.7 points off. California did 36 points better than expected. Biggest reasons: efficiency, worth about 8 points. California succeeded on 35% of its plays and Pittsburgh on 40%, which usually means Pittsburgh by 4; and turnovers, worth about 7 points. Pittsburgh had 4 turnovers and California 2. Another 15 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 58, against the model's 52.1 and the market's 47.5, so 5.9 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401856757,
@@ -605,8 +740,8 @@
    "winner": false,
    "ats": "loss",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Auburn beat Alabama 30\u201323. The model had Alabama by 15.7, so it was 22.7 points off. Auburn did 23 points better than expected. Biggest reasons: efficiency, worth about 23 points. Auburn succeeded on 50% of its plays and Alabama on 41%, which usually means Auburn by 7; and finishing drives, worth about 7 points. Auburn scored 31 points on 6 trips inside the 40, and Alabama 16 on 6.",
+   "total_review": "Total points: 53, against the model's 51.4 and the market's 49.5, so 1.6 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401858538,
@@ -631,8 +766,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Indiana beat Purdue 41\u201314. The model had Indiana by 29.2, so it was 2.2 points off. Close: within a touchdown.",
+   "total_review": "Total points: 55, against the model's 51.8 and the market's 52.5, so 3.2 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401856765,
@@ -657,8 +792,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Tennessee beat Vanderbilt 26\u201312. The model had Tennessee by 20.2, so it was 6.2 points off. Close: within a touchdown.",
+   "total_review": "Total points: 38, against the model's 48.2 and the market's 43.5, so 10.2 fewer than the model expected. Biggest reasons: efficiency, worth about 11 points. The offenses succeeded on 22% and 47% of their plays, which usually means about 38 points; and finishing drives, worth about 4 points. The teams scored 32 points on 10 trips inside the 40. Another 12 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401860929,
@@ -683,8 +818,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Washington State beat San Diego State 20\u201314. The model had Washington State by 6.9, so it was 0.9 points off. Close: within a touchdown.",
+   "total_review": "Total points: 34, against the model's 49.7 and the market's 46.5, so 15.7 fewer than the model expected. Biggest reasons: efficiency, worth about 9 points. The offenses succeeded on 43% and 31% of their plays, which usually means about 41 points; and finishing drives, worth about 5 points. The teams scored 27 points on 9 trips inside the 40. Another 9 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401856877,
@@ -709,8 +844,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Oklahoma State beat Kansas 49\u201347. The model had Oklahoma State by 6.9, so it was 4.9 points off. Close: within a touchdown.",
+   "total_review": "Total points: 96, against the model's 64.0 and the market's 65.5, so 32.0 more than the model expected. Main reason: big plays, worth about 14 points. The teams had 12 plays of 20+ yards. Another 21 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401860926,
@@ -735,8 +870,8 @@
    "winner": true,
    "ats": "push",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Boise State beat Colorado State 49\u201328. The model had Boise State by 26.5, so it was 5.5 points off. Close: within a touchdown.",
+   "total_review": "Total points: 77, against the model's 75.2 and the market's 76.5, so 1.8 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401858542,
@@ -865,8 +1000,8 @@
    "winner": false,
    "ats": "loss",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Massachusetts beat Bowling Green 16\u201313. The model had Bowling Green by 5.5, so it was 8.5 points off. Massachusetts did 8 points better than expected. Main reason: efficiency, worth about 5 points. Massachusetts succeeded on 27% of its plays and Bowling Green on 29%, which usually means Bowling Green by 1. Another 8 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 29, against the model's 46.3 and the market's 43.5, so 17.3 fewer than the model expected. Biggest reasons: efficiency, worth about 24 points. The offenses succeeded on 29% and 27% of their plays, which usually means about 23 points; and finishing drives, worth about 5 points. The teams scored 22 points on 8 trips inside the 40."
   },
   {
    "id": 401864550,
@@ -918,7 +1053,7 @@
    "ats": "win",
    "over_under": "win",
    "review": "South Florida beat Tulane 34\u201324. The model had South Florida by 10.0, so it was 0.0 points off. Close: within a touchdown.",
-   "total_review": "Total points: 58, against the model's 46.9 and the market's 43.5, so 11.1 more than the model expected. Main reason: big plays, worth about 8 points. The teams had 7 plays of 20+ yards."
+   "total_review": "Total points: 58, against the model's 46.9 and the market's 43.5, so 11.1 more than the model expected. Main reason: big plays, worth about 9 points. The teams had 8 plays of 20+ yards."
   },
   {
    "id": 401858543,
@@ -995,8 +1130,8 @@
    "winner": false,
    "ats": "win",
    "over_under": "loss",
-   "review": "Stanford beat SMU 35\u201334. The model had SMU by 6.8, so it was 7.8 points off. Stanford did 8 points better than expected. Main reason: efficiency, worth about 13 points. Stanford succeeded on 56% of its plays and SMU on 50%, which usually means Stanford by 7.",
-   "total_review": "Total points: 69, against the model's 56.8 and the market's 60.5, so 12.2 more than the model expected. Biggest reasons: efficiency, worth about 20 points. The offenses succeeded on 56% and 50% of their plays, which usually means about 77 points; and big plays, worth about 12 points. The teams had 10 plays of 20+ yards."
+   "review": "Stanford beat SMU 35\u201334. The model had SMU by 6.8, so it was 7.8 points off. Stanford did 8 points better than expected. Main reason: efficiency, worth about 13 points. Stanford succeeded on 56% of its plays and SMU on 51%, which usually means Stanford by 6.",
+   "total_review": "Total points: 69, against the model's 56.8 and the market's 60.5, so 12.2 more than the model expected. Biggest reasons: efficiency, worth about 21 points. The offenses succeeded on 56% and 51% of their plays, which usually means about 78 points; and big plays, worth about 12 points. The teams had 10 plays of 20+ yards."
   },
   {
    "id": 401858312,
@@ -1178,7 +1313,7 @@
    "ats": "win",
    "over_under": "win",
    "review": "Middle Tennessee beat New Mexico State 49\u201335. The model had Middle Tennessee by 5.0, so it was 9.0 points off. Middle Tennessee did 9 points better than expected. Main reason: turnovers, worth about 13 points. New Mexico State had 4 turnovers and Middle Tennessee 0.",
-   "total_review": "Total points: 84, against the model's 57.5 and the market's 51.5, so 26.5 more than the model expected. Biggest reasons: big plays, worth about 14 points. The teams had 12 plays of 20+ yards; and finishing drives, worth about 10 points. The teams scored 63 points on 11 trips inside the 40."
+   "total_review": "Total points: 84, against the model's 57.5 and the market's 51.5, so 26.5 more than the model expected. Biggest reasons: big plays, worth about 14 points. The teams had 12 plays of 20+ yards; and finishing drives, worth about 11 points. The teams scored 70 points on 12 trips inside the 40."
   },
   {
    "id": 401871082,
@@ -1230,7 +1365,7 @@
    "ats": "win",
    "over_under": "loss",
    "review": "Liberty beat Missouri State 52\u201329. The model had Liberty by 19.7, so it was 3.3 points off. Close: within a touchdown.",
-   "total_review": "Total points: 81, against the model's 52.7 and the market's 53.5, so 28.3 more than the model expected. Biggest reasons: big plays, worth about 17 points. The teams had 15 plays of 20+ yards; and efficiency, worth about 14 points. The offenses succeeded on 38% and 60% of their plays, which usually means about 67 points."
+   "total_review": "Total points: 81, against the model's 52.7 and the market's 53.5, so 28.3 more than the model expected. Biggest reasons: big plays, worth about 17 points. The teams had 15 plays of 20+ yards; and efficiency, worth about 13 points. The offenses succeeded on 38% and 59% of their plays, which usually means about 66 points."
   },
   {
    "id": 401869959,
@@ -1333,7 +1468,7 @@
    "winner": false,
    "ats": "loss",
    "over_under": "win",
-   "review": "Iowa State beat Kansas State 38\u201320. The model had Kansas State by 0.8, so it was 18.8 points off. Iowa State did 19 points better than expected. Biggest reasons: turnovers, worth about 7 points. Kansas State had 2 turnovers and Iowa State 0; and big plays, worth about 6 points. Iowa State had 9 plays of 20+ yards and Kansas State 2. Another 10 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "review": "Iowa State beat Kansas State 38\u201320. The model had Kansas State by 0.8, so it was 18.8 points off. Iowa State did 19 points better than expected. Biggest reasons: turnovers, worth about 7 points. Kansas State had 2 turnovers and Iowa State 0; and big plays, worth about 6 points. Iowa State had 9 plays of 20+ yards and Kansas State 2. Another 8 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
    "total_review": "Total points: 58, against the model's 58.1 and the market's 53.5, so 0.1 fewer than the model expected. Close: within a touchdown."
   },
   {
@@ -1438,7 +1573,7 @@
    "ats": "loss",
    "over_under": "win",
    "review": "Kennesaw State beat Western Kentucky 35\u201331. The model had Western Kentucky by 2.3, so it was 6.3 points off. Close: within a touchdown.",
-   "total_review": "Total points: 66, against the model's 56.1 and the market's 53.5, so 9.9 more than the model expected. Biggest reasons: big plays, worth about 14 points. The teams had 12 plays of 20+ yards; and efficiency, worth about 10 points. The offenses succeeded on 52% and 43% of their plays, which usually means about 66 points."
+   "total_review": "Total points: 66, against the model's 56.1 and the market's 53.5, so 9.9 more than the model expected. Biggest reasons: big plays, worth about 14 points. The teams had 12 plays of 20+ yards; and efficiency, worth about 11 points. The offenses succeeded on 53% and 43% of their plays, which usually means about 67 points."
   },
   {
    "id": 401862837,
@@ -1490,7 +1625,7 @@
    "ats": "loss",
    "over_under": "loss",
    "review": "LSU beat Arkansas 25\u201310. The model had LSU by 13.0, so it was 2.0 points off. Close: within a touchdown.",
-   "total_review": "Total points: 35, against the model's 49.6 and the market's 49.5, so 14.6 fewer than the model expected. Main reason: finishing drives, worth about 11 points. The teams scored 30 points on 13 trips inside the 40. Another 28 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+   "total_review": "Total points: 35, against the model's 49.6 and the market's 49.5, so 14.6 fewer than the model expected. Main reason: finishing drives, worth about 11 points. The teams scored 30 points on 13 trips inside the 40. Another 30 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401858537,
@@ -1542,7 +1677,7 @@
    "ats": "win",
    "over_under": "win",
    "review": "Georgia Southern beat Louisiana Tech 41\u20133. The model had Georgia Southern by 3.6, so it was 34.4 points off. Georgia Southern did 34 points better than expected. Biggest reasons: finishing drives, worth about 13 points. Georgia Southern scored 20 points on 4 trips inside the 40, and Louisiana Tech 3 on 7; and turnovers, worth about 10 points. Louisiana Tech had 4 turnovers and Georgia Southern 1.",
-   "total_review": "Total points: 44, against the model's 53.5 and the market's 54.5, so 9.5 fewer than the model expected. Main reason: finishing drives, worth about 11 points. The teams scored 23 points on 11 trips inside the 40. Another 33 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+   "total_review": "Total points: 44, against the model's 53.5 and the market's 54.5, so 9.5 fewer than the model expected. Main reason: finishing drives, worth about 11 points. The teams scored 23 points on 11 trips inside the 40. Another 30 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401866474,
@@ -1645,7 +1780,7 @@
    "winner": true,
    "ats": "win",
    "over_under": "win",
-   "review": "Ohio State beat Michigan 45\u20130. The model had Ohio State by 16.1, so it was 28.9 points off. Ohio State did 29 points better than expected. Biggest reasons: efficiency, worth about 20 points. Ohio State succeeded on 54% of its plays and Michigan on 20%, which usually means Ohio State by 36; and finishing drives, worth about 10 points. Ohio State scored 45 points on 8 trips inside the 40, and Michigan 0 on 2.",
+   "review": "Ohio State beat Michigan 45\u20130. The model had Ohio State by 16.1, so it was 28.9 points off. Ohio State did 29 points better than expected. Biggest reasons: efficiency, worth about 19 points. Ohio State succeeded on 54% of its plays and Michigan on 20%, which usually means Ohio State by 35; and finishing drives, worth about 10 points. Ohio State scored 45 points on 8 trips inside the 40, and Michigan 0 on 2.",
    "total_review": "Total points: 45, against the model's 46.0 and the market's 38.5, so 1.0 fewer than the model expected. Close: within a touchdown."
   },
   {
@@ -1697,8 +1832,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "win",
-   "review": "North Carolina beat NC State 35\u20136. The model had North Carolina by 4.3, so it was 24.7 points off. North Carolina did 25 points better than expected. Main reason: turnovers, worth about 7 points. NC State had 3 turnovers and North Carolina 1. Another 15 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
-   "total_review": "Total points: 41, against the model's 51.1 and the market's 54.5, so 10.1 fewer than the model expected. Main reason: finishing drives, worth about 7 points. The teams scored 27 points on 10 trips inside the 40. Another 35 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+   "review": "North Carolina beat NC State 35\u20136. The model had North Carolina by 4.3, so it was 24.7 points off. North Carolina did 25 points better than expected. Main reason: turnovers, worth about 7 points. NC State had 3 turnovers and North Carolina 1. Another 13 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 41, against the model's 51.1 and the market's 54.5, so 10.1 fewer than the model expected. Main reason: finishing drives, worth about 7 points. The teams scored 27 points on 10 trips inside the 40. Another 34 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401858311,
@@ -1776,7 +1911,7 @@
    "ats": "loss",
    "over_under": "loss",
    "review": "Utah beat West Virginia 52\u201328. The model had Utah by 28.1, so it was 4.1 points off. Close: within a touchdown.",
-   "total_review": "Total points: 80, against the model's 66.9 and the market's 68.5, so 13.1 more than the model expected. Biggest reasons: big plays, worth about 15 points. The teams had 13 plays of 20+ yards; and finishing drives, worth about 8 points. The teams scored 59 points on 11 trips inside the 40."
+   "total_review": "Total points: 80, against the model's 66.9 and the market's 68.5, so 13.1 more than the model expected. Biggest reasons: big plays, worth about 15 points. The teams had 13 plays of 20+ yards; and defensive and return touchdowns, worth about 7 points. There was 1."
   },
   {
    "id": 401858544,
@@ -1853,8 +1988,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "win",
-   "review": "New Mexico beat Air Force 42\u201319. The model had New Mexico by 4.0, so it was 19.0 points off. New Mexico did 19 points better than expected. Main reason: finishing drives, worth about 7 points. New Mexico scored 35 points on 6 trips inside the 40, and Air Force 20 on 6.",
-   "total_review": "Total points: 61, against the model's 47.9 and the market's 41.5, so 13.1 more than the model expected. Biggest reasons: efficiency, worth about 19 points. The offenses succeeded on 54% and 45% of their plays, which usually means about 67 points; and big plays, worth about 17 points. The teams had 15 plays of 20+ yards."
+   "review": "New Mexico beat Air Force 42\u201319. The model had New Mexico by 4.0, so it was 19.0 points off. New Mexico did 19 points better than expected. Main reason: finishing drives, worth about 5 points. New Mexico scored 35 points on 7 trips inside the 40, and Air Force 20 on 6. Another 8 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 61, against the model's 47.9 and the market's 41.5, so 13.1 more than the model expected. Biggest reasons: efficiency, worth about 18 points. The offenses succeeded on 53% and 45% of their plays, which usually means about 66 points; and big plays, worth about 17 points. The teams had 15 plays of 20+ yards."
   },
   {
    "id": 401864549,
@@ -1932,7 +2067,7 @@
    "ats": "loss",
    "over_under": "win",
    "review": "Florida beat Florida State 26\u201310. The model had Florida by 2.7, so it was 13.3 points off. Florida did 13 points better than expected. Main reason: nothing in these stats stands out, so it came down to things like field position, kicking, penalties or late-game situations.",
-   "total_review": "Total points: 36, against the model's 52.1 and the market's 53.5, so 16.1 fewer than the model expected. Biggest reasons: efficiency, worth about 8 points. The offenses succeeded on 36% and 40% of their plays, which usually means about 44 points; and finishing drives, worth about 4 points. The teams scored 36 points on 11 trips inside the 40. Another 16 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+   "total_review": "Total points: 36, against the model's 52.1 and the market's 53.5, so 16.1 fewer than the model expected. Biggest reasons: efficiency, worth about 9 points. The offenses succeeded on 36% and 39% of their plays, which usually means about 43 points; and finishing drives, worth about 4 points. The teams scored 36 points on 11 trips inside the 40. Another 15 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401869930,
@@ -1958,7 +2093,7 @@
    "ats": "win",
    "over_under": "win",
    "review": "South Alabama beat App State 20\u201313. The model had South Alabama by 3.7, so it was 3.3 points off. Close: within a touchdown.",
-   "total_review": "Total points: 33, against the model's 53.9 and the market's 56.5, so 20.9 fewer than the model expected. Main reason: efficiency, worth about 10 points. The offenses succeeded on 35% and 40% of their plays, which usually means about 44 points. Another 18 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+   "total_review": "Total points: 33, against the model's 53.9 and the market's 56.5, so 20.9 fewer than the model expected. Main reason: efficiency, worth about 9 points. The offenses succeeded on 37% and 40% of their plays, which usually means about 45 points. Another 17 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401866473,
@@ -2114,7 +2249,7 @@
    "ats": "loss",
    "over_under": "no pick",
    "review": "Texas Tech beat TCU 48\u201327. The model had Texas Tech by 13.2, so it was 7.8 points off. Texas Tech did 8 points better than expected. Biggest reasons: turnovers, worth about 7 points. TCU had 2 turnovers and Texas Tech 0; and finishing drives, worth about 6 points. Texas Tech scored 41 points on 7 trips inside the 40, and TCU 27 on 7.",
-   "total_review": "Total points: 75, against the model's 47.5 and the market's 47.5, so 27.5 more than the model expected. Biggest reasons: efficiency, worth about 15 points. The offenses succeeded on 56% and 39% of their plays, which usually means about 63 points; and big plays, worth about 14 points. The teams had 12 plays of 20+ yards."
+   "total_review": "Total points: 75, against the model's 47.5 and the market's 47.5, so 27.5 more than the model expected. Biggest reasons: big plays, worth about 14 points. The teams had 12 plays of 20+ yards; and efficiency, worth about 14 points. The offenses succeeded on 54% and 39% of their plays, which usually means about 61 points."
   },
   {
    "id": 401866471,
@@ -2139,7 +2274,7 @@
    "winner": false,
    "ats": "loss",
    "over_under": "win",
-   "review": "Miami (OH) beat Western Michigan 28\u201324. The model had Western Michigan by 7.5, so it was 11.5 points off. Miami (OH) did 12 points better than expected. Main reason: turnovers, worth about 7 points. Western Michigan had 2 turnovers and Miami (OH) 0.",
+   "review": "Miami (OH) beat Western Michigan 28\u201324. The model had Western Michigan by 7.5, so it was 11.5 points off. Miami (OH) did 12 points better than expected. Main reason: turnovers, worth about 7 points. Western Michigan had 2 turnovers and Miami (OH) 0. Another 10 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
    "total_review": "Total points: 52, against the model's 49.9 and the market's 44.5, so 2.1 more than the model expected. Close: within a touchdown."
   },
   {
