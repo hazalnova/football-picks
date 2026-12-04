@@ -1,6 +1,6 @@
 {
  "league": "College",
- "updated": "2026-12-03T11:50-05:00",
+ "updated": "2026-12-04T01:52-05:00",
  "season": 2026,
  "week": 14,
  "week_label": "Week 14",
@@ -24,16 +24,16 @@
     "home_margin": 16.5,
     "home_win": 0.848,
     "total": 52.1,
-    "over": 0.493,
+    "over": 0.494,
     "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 13.5,
-    "home_win": 0.812,
-    "total": 51.5,
-    "over": 0.483,
-    "home_moneyline": -550.0,
-    "away_moneyline": 410.0
+    "home_margin": 12.5,
+    "home_win": 0.8,
+    "total": 50.5,
+    "over": 0.522,
+    "home_moneyline": -500.0,
+    "away_moneyline": 380.0
    },
    "final": null
   },
@@ -133,15 +133,15 @@
     "home_win": 0.829,
     "total": 48.6,
     "over": 0.5,
-    "home_cover": 0.49
+    "home_cover": 0.492
    },
    "vegas": {
-    "home_margin": 7.0,
-    "home_win": 0.71,
+    "home_margin": 9.5,
+    "home_win": 0.748,
     "total": 39.5,
     "over": 0.5,
-    "home_moneyline": -285.0,
-    "away_moneyline": 230.0
+    "home_moneyline": -355.0,
+    "away_moneyline": 280.0
    },
    "final": null
   },
@@ -159,14 +159,14 @@
     "home_margin": -1.5,
     "home_win": 0.462,
     "total": 60.3,
-    "over": 0.496,
+    "over": 0.495,
     "home_cover": 0.498
    },
    "vegas": {
     "home_margin": 3.0,
     "home_win": 0.593,
-    "total": 56.5,
-    "over": 0.511,
+    "total": 57.5,
+    "over": 0.489,
     "home_moneyline": -162.0,
     "away_moneyline": 136.0
    },
@@ -214,10 +214,10 @@
     "home_win": 0.748,
     "total": 49.1,
     "over": 0.497,
-    "home_cover": 0.494
+    "home_cover": 0.493
    },
    "vegas": {
-    "home_margin": 8.5,
+    "home_margin": 7.5,
     "home_win": 0.744,
     "total": 43.5,
     "over": 0.511,
@@ -240,16 +240,16 @@
     "home_margin": 6.0,
     "home_win": 0.645,
     "total": 60.8,
-    "over": 0.497,
-    "home_cover": 0.495
+    "over": 0.496,
+    "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 6.5,
-    "home_win": 0.696,
-    "total": 54.5,
+    "home_margin": 4.5,
+    "home_win": 0.645,
+    "total": 56.5,
     "over": 0.511,
-    "home_moneyline": -265.0,
-    "away_moneyline": 215.0
+    "home_moneyline": -205.0,
+    "away_moneyline": 170.0
    },
    "final": null
   },
