@@ -1,6 +1,6 @@
 {
  "league": "College",
- "updated": "2026-12-04T01:52-05:00",
+ "updated": "2026-12-05T07:03-05:00",
  "season": 2026,
  "week": 14,
  "week_label": "Week 14",
@@ -13,7 +13,7 @@
   {
    "id": 401869535,
    "kickoff": "2026-12-04T18:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Jacksonville State",
    "home": "Liberty",
    "away_conference": "Conference USA",
@@ -24,23 +24,26 @@
     "home_margin": 16.5,
     "home_win": 0.848,
     "total": 52.1,
-    "over": 0.494,
-    "home_cover": 0.493
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 12.5,
-    "home_win": 0.8,
-    "total": 50.5,
-    "over": 0.522,
-    "home_moneyline": -500.0,
-    "away_moneyline": 380.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 20,
+    "home": 17
+   }
   },
   {
    "id": 401869546,
    "kickoff": "2026-12-04T19:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Louisiana Tech",
    "home": "Georgia Southern",
    "away_conference": "Sun Belt",
@@ -51,23 +54,26 @@
     "home_margin": 11.9,
     "home_win": 0.77,
     "total": 52.0,
-    "over": 0.493,
-    "home_cover": 0.49
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 3.0,
-    "home_win": 0.593,
-    "total": 51.5,
-    "over": 0.511,
-    "home_moneyline": -162.0,
-    "away_moneyline": 136.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 17,
+    "home": 41
+   }
   },
   {
    "id": 401869533,
    "kickoff": "2026-12-04T20:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "Texas Tech",
    "home": "Utah",
    "away_conference": "Big 12",
@@ -77,24 +83,27 @@
    "model": {
     "home_margin": 4.5,
     "home_win": 0.611,
-    "total": 62.8,
-    "over": 0.494,
-    "home_cover": 0.494
+    "total": 62.7,
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 2.5,
-    "home_win": 0.551,
-    "total": 61.5,
-    "over": 0.504,
-    "home_moneyline": -135.0,
-    "away_moneyline": 114.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 33,
+    "home": 34
+   }
   },
   {
    "id": 401869542,
    "kickoff": "2026-12-04T20:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "San Diego State",
    "home": "Boise State",
    "away_conference": "Pac-12",
@@ -105,23 +114,26 @@
     "home_margin": 16.2,
     "home_win": 0.842,
     "total": 56.4,
-    "over": 0.492,
-    "home_cover": 0.496
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 17.5,
-    "home_win": 0.852,
-    "total": 57.5,
-    "over": 0.5,
-    "home_moneyline": -800.0,
-    "away_moneyline": 550.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 17,
+    "home": 28
+   }
   },
   {
    "id": 401874049,
    "kickoff": "2026-12-04T21:00:00-05:00",
-   "status": "upcoming",
+   "status": "final",
    "away": "North Dakota State",
    "home": "New Mexico",
    "away_conference": "Mountain West",
@@ -132,18 +144,21 @@
     "home_margin": 15.3,
     "home_win": 0.829,
     "total": 48.6,
-    "over": 0.5,
-    "home_cover": 0.492
+    "over": null,
+    "home_cover": null
    },
    "vegas": {
-    "home_margin": 9.5,
-    "home_win": 0.748,
-    "total": 39.5,
-    "over": 0.5,
-    "home_moneyline": -355.0,
-    "away_moneyline": 280.0
+    "home_margin": null,
+    "home_win": null,
+    "total": null,
+    "over": null,
+    "home_moneyline": null,
+    "away_moneyline": null
    },
-   "final": null
+   "final": {
+    "away": 27,
+    "home": 30
+   }
   },
   {
    "id": 401858318,
@@ -159,16 +174,16 @@
     "home_margin": -1.5,
     "home_win": 0.462,
     "total": 60.3,
-    "over": 0.495,
+    "over": 0.494,
     "home_cover": 0.498
    },
    "vegas": {
     "home_margin": 3.0,
-    "home_win": 0.593,
-    "total": 57.5,
+    "home_win": 0.583,
+    "total": 58.5,
     "over": 0.489,
-    "home_moneyline": -162.0,
-    "away_moneyline": 136.0
+    "home_moneyline": -155.0,
+    "away_moneyline": 130.0
    },
    "final": null
   },
@@ -191,11 +206,11 @@
    },
    "vegas": {
     "home_margin": -7.5,
-    "home_win": 0.286,
+    "home_win": 0.278,
     "total": 49.5,
     "over": 0.489,
-    "home_moneyline": 235.0,
-    "away_moneyline": -290.0
+    "home_moneyline": 245.0,
+    "away_moneyline": -305.0
    },
    "final": null
   },
@@ -214,13 +229,13 @@
     "home_win": 0.748,
     "total": 49.1,
     "over": 0.497,
-    "home_cover": 0.493
+    "home_cover": 0.494
    },
    "vegas": {
-    "home_margin": 7.5,
+    "home_margin": 8.5,
     "home_win": 0.744,
     "total": 43.5,
-    "over": 0.511,
+    "over": 0.5,
     "home_moneyline": -345.0,
     "away_moneyline": 275.0
    },
@@ -240,14 +255,14 @@
     "home_margin": 6.0,
     "home_win": 0.645,
     "total": 60.8,
-    "over": 0.496,
+    "over": 0.495,
     "home_cover": 0.494
    },
    "vegas": {
     "home_margin": 4.5,
     "home_win": 0.645,
-    "total": 56.5,
-    "over": 0.511,
+    "total": 57.5,
+    "over": 0.5,
     "home_moneyline": -205.0,
     "away_moneyline": 170.0
    },
@@ -283,33 +298,61 @@
  ],
  "record": {
   "season": {
-   "games": 441,
+   "games": 446,
    "winners": {
-    "right": 305,
-    "picked": 440
+    "right": 309,
+    "picked": 445
    },
    "ats": {
-    "win": 212,
-    "loss": 214,
+    "win": 214,
+    "loss": 217,
     "push": 10
    },
    "over_under": {
-    "win": 202,
-    "loss": 229,
+    "win": 205,
+    "loss": 231,
     "push": 0
    },
    "spread_miss": {
     "model": 12.3,
     "vegas": 11.8,
-    "games": 441
+    "games": 446
    },
    "total_miss": {
     "model": 13.1,
     "vegas": 12.6,
-    "games": 441
+    "games": 446
    }
   },
   "weeks": [
+   {
+    "week": 14,
+    "games": 5,
+    "winners": {
+     "right": 4,
+     "picked": 5
+    },
+    "ats": {
+     "win": 2,
+     "loss": 3,
+     "push": 0
+    },
+    "over_under": {
+     "win": 3,
+     "loss": 2,
+     "push": 0
+    },
+    "spread_miss": {
+     "model": 10.4,
+     "vegas": 9.8,
+     "games": 5
+    },
+    "total_miss": {
+     "model": 9.0,
+     "vegas": 11.1,
+     "games": 5
+    }
+   },
    {
     "week": 13,
     "games": 69,
@@ -509,6 +552,136 @@
   ]
  },
  "results": [
+  {
+   "id": 401874049,
+   "week": 14,
+   "kickoff": "2026-12-04T21:00:00-05:00",
+   "away": "North Dakota State",
+   "home": "New Mexico",
+   "final": {
+    "away": 27,
+    "home": 30
+   },
+   "model": {
+    "home_margin": 15.3,
+    "home_win": 0.829,
+    "total": 48.6
+   },
+   "vegas": {
+    "home_margin": 7.0,
+    "home_win": 0.71,
+    "total": 39.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401869542,
+   "week": 14,
+   "kickoff": "2026-12-04T20:00:00-05:00",
+   "away": "San Diego State",
+   "home": "Boise State",
+   "final": {
+    "away": 17,
+    "home": 28
+   },
+   "model": {
+    "home_margin": 15.6,
+    "home_win": 0.833,
+    "total": 56.4
+   },
+   "vegas": {
+    "home_margin": 16.5,
+    "home_win": 0.847,
+    "total": 57.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401869533,
+   "week": 14,
+   "kickoff": "2026-12-04T20:00:00-05:00",
+   "away": "Texas Tech",
+   "home": "Utah",
+   "final": {
+    "away": 33,
+    "home": 34
+   },
+   "model": {
+    "home_margin": 4.4,
+    "home_win": 0.607,
+    "total": 62.8
+   },
+   "vegas": {
+    "home_margin": 2.5,
+    "home_win": 0.563,
+    "total": 61.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401869546,
+   "week": 14,
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "away": "Louisiana Tech",
+   "home": "Georgia Southern",
+   "final": {
+    "away": 17,
+    "home": 41
+   },
+   "model": {
+    "home_margin": 11.9,
+    "home_win": 0.77,
+    "total": 52.0
+   },
+   "vegas": {
+    "home_margin": 2.5,
+    "home_win": 0.563,
+    "total": 52.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "loss",
+   "review": null,
+   "total_review": null
+  },
+  {
+   "id": 401869535,
+   "week": 14,
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "away": "Jacksonville State",
+   "home": "Liberty",
+   "final": {
+    "away": 20,
+    "home": 17
+   },
+   "model": {
+    "home_margin": 16.6,
+    "home_win": 0.849,
+    "total": 52.1
+   },
+   "vegas": {
+    "home_margin": 13.5,
+    "home_win": 0.812,
+    "total": 51.5
+   },
+   "winner": false,
+   "ats": "loss",
+   "over_under": "loss",
+   "review": null,
+   "total_review": null
+  },
   {
    "id": 401864547,
    "week": 13,
@@ -12036,8 +12209,8 @@
    ]
   },
   "season": {
-   "games": 441,
-   "winners": 0.694,
+   "games": 446,
+   "winners": 0.695,
    "brier": 0.198,
    "margin_miss": 12.3,
    "total_miss": 13.1,
@@ -12052,21 +12225,21 @@
     },
     {
      "label": "60\u201370%",
-     "games": 117,
-     "predicted": 0.655,
-     "actual": 0.632
+     "games": 118,
+     "predicted": 0.654,
+     "actual": 0.636
     },
     {
      "label": "70\u201380%",
-     "games": 96,
-     "predicted": 0.75,
-     "actual": 0.74
+     "games": 97,
+     "predicted": 0.751,
+     "actual": 0.742
     },
     {
      "label": "80\u201390%",
-     "games": 84,
-     "predicted": 0.845,
-     "actual": 0.81
+     "games": 87,
+     "predicted": 0.844,
+     "actual": 0.805
     },
     {
      "label": "90%+",
@@ -12146,6 +12319,16 @@
     "total_miss": 11.8,
     "vegas_margin_miss": 11.4,
     "vegas_total_miss": 11.7
+   },
+   {
+    "week": 14,
+    "games": 5,
+    "winners": 0.8,
+    "brier": 0.197,
+    "margin_miss": 10.4,
+    "total_miss": 9.0,
+    "vegas_margin_miss": 9.8,
+    "vegas_total_miss": 11.1
    }
   ]
  }
