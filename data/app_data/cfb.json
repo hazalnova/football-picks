@@ -1,9 +1,9 @@
 {
  "league": "College",
- "updated": "2026-12-05T07:03-05:00",
+ "updated": "2026-12-06T15:47-05:00",
  "season": 2026,
- "week": 14,
- "week_label": "Week 14",
+ "week": 15,
+ "week_label": "Week 15",
  "models": {
   "margin": "cfb_margin_v3",
   "totals": "cfb_totals_v1",
@@ -11,346 +11,88 @@
  },
  "games": [
   {
-   "id": 401869535,
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "status": "final",
-   "away": "Jacksonville State",
-   "home": "Liberty",
-   "away_conference": "Conference USA",
-   "home_conference": "Conference USA",
-   "neutral": false,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 16.5,
-    "home_win": 0.848,
-    "total": 52.1,
-    "over": null,
-    "home_cover": null
-   },
-   "vegas": {
-    "home_margin": null,
-    "home_win": null,
-    "total": null,
-    "over": null,
-    "home_moneyline": null,
-    "away_moneyline": null
-   },
-   "final": {
-    "away": 20,
-    "home": 17
-   }
-  },
-  {
-   "id": 401869546,
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "status": "final",
-   "away": "Louisiana Tech",
-   "home": "Georgia Southern",
-   "away_conference": "Sun Belt",
-   "home_conference": "Sun Belt",
-   "neutral": false,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 11.9,
-    "home_win": 0.77,
-    "total": 52.0,
-    "over": null,
-    "home_cover": null
-   },
-   "vegas": {
-    "home_margin": null,
-    "home_win": null,
-    "total": null,
-    "over": null,
-    "home_moneyline": null,
-    "away_moneyline": null
-   },
-   "final": {
-    "away": 17,
-    "home": 41
-   }
-  },
-  {
-   "id": 401869533,
-   "kickoff": "2026-12-04T20:00:00-05:00",
-   "status": "final",
-   "away": "Texas Tech",
-   "home": "Utah",
-   "away_conference": "Big 12",
-   "home_conference": "Big 12",
-   "neutral": true,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 4.5,
-    "home_win": 0.611,
-    "total": 62.7,
-    "over": null,
-    "home_cover": null
-   },
-   "vegas": {
-    "home_margin": null,
-    "home_win": null,
-    "total": null,
-    "over": null,
-    "home_moneyline": null,
-    "away_moneyline": null
-   },
-   "final": {
-    "away": 33,
-    "home": 34
-   }
-  },
-  {
-   "id": 401869542,
-   "kickoff": "2026-12-04T20:00:00-05:00",
-   "status": "final",
-   "away": "San Diego State",
-   "home": "Boise State",
-   "away_conference": "Pac-12",
-   "home_conference": "Pac-12",
-   "neutral": false,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 16.2,
-    "home_win": 0.842,
-    "total": 56.4,
-    "over": null,
-    "home_cover": null
-   },
-   "vegas": {
-    "home_margin": null,
-    "home_win": null,
-    "total": null,
-    "over": null,
-    "home_moneyline": null,
-    "away_moneyline": null
-   },
-   "final": {
-    "away": 17,
-    "home": 28
-   }
-  },
-  {
-   "id": 401874049,
-   "kickoff": "2026-12-04T21:00:00-05:00",
-   "status": "final",
-   "away": "North Dakota State",
-   "home": "New Mexico",
-   "away_conference": "Mountain West",
-   "home_conference": "Mountain West",
-   "neutral": false,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 15.3,
-    "home_win": 0.829,
-    "total": 48.6,
-    "over": null,
-    "home_cover": null
-   },
-   "vegas": {
-    "home_margin": null,
-    "home_win": null,
-    "total": null,
-    "over": null,
-    "home_moneyline": null,
-    "away_moneyline": null
-   },
-   "final": {
-    "away": 27,
-    "home": 30
-   }
-  },
-  {
-   "id": 401858318,
-   "kickoff": "2026-12-05T12:00:00-05:00",
+   "id": 401862844,
+   "kickoff": "2026-12-12T15:00:00-05:00",
    "status": "upcoming",
-   "away": "Wake Forest",
-   "home": "Miami",
-   "away_conference": "ACC",
-   "home_conference": "ACC",
-   "neutral": true,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": -1.5,
-    "home_win": 0.462,
-    "total": 60.3,
-    "over": 0.494,
-    "home_cover": 0.498
-   },
-   "vegas": {
-    "home_margin": 3.0,
-    "home_win": 0.583,
-    "total": 58.5,
-    "over": 0.489,
-    "home_moneyline": -155.0,
-    "away_moneyline": 130.0
-   },
-   "final": null
-  },
-  {
-   "id": 401869536,
-   "kickoff": "2026-12-05T12:00:00-05:00",
-   "status": "upcoming",
-   "away": "Toledo",
-   "home": "Buffalo",
-   "away_conference": "Mid-American",
-   "home_conference": "Mid-American",
-   "neutral": true,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": -8.8,
-    "home_win": 0.292,
-    "total": 48.7,
-    "over": 0.492,
-    "home_cover": 0.496
-   },
-   "vegas": {
-    "home_margin": -7.5,
-    "home_win": 0.278,
-    "total": 49.5,
-    "over": 0.489,
-    "home_moneyline": 245.0,
-    "away_moneyline": -305.0
-   },
-   "final": null
-  },
-  {
-   "id": 401869545,
-   "kickoff": "2026-12-05T16:00:00-05:00",
-   "status": "upcoming",
-   "away": "Texas",
-   "home": "Georgia",
-   "away_conference": "SEC",
-   "home_conference": "SEC",
-   "neutral": true,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 10.8,
-    "home_win": 0.748,
-    "total": 49.1,
-    "over": 0.497,
-    "home_cover": 0.494
-   },
-   "vegas": {
-    "home_margin": 8.5,
-    "home_win": 0.744,
-    "total": 43.5,
-    "over": 0.5,
-    "home_moneyline": -345.0,
-    "away_moneyline": 275.0
-   },
-   "final": null
-  },
-  {
-   "id": 401869532,
-   "kickoff": "2026-12-05T20:00:00-05:00",
-   "status": "upcoming",
-   "away": "North Texas",
-   "home": "UTSA",
+   "away": "Navy",
+   "home": "Army",
    "away_conference": "American Athletic",
    "home_conference": "American Athletic",
-   "neutral": false,
-   "fbs_vs_fbs": true,
-   "model": {
-    "home_margin": 6.0,
-    "home_win": 0.645,
-    "total": 60.8,
-    "over": 0.495,
-    "home_cover": 0.494
-   },
-   "vegas": {
-    "home_margin": 4.5,
-    "home_win": 0.645,
-    "total": 57.5,
-    "over": 0.5,
-    "home_moneyline": -205.0,
-    "away_moneyline": 170.0
-   },
-   "final": null
-  },
-  {
-   "id": 401869534,
-   "kickoff": "2026-12-05T20:00:00-05:00",
-   "status": "upcoming",
-   "away": "UCLA",
-   "home": "Indiana",
-   "away_conference": "Big Ten",
-   "home_conference": "Big Ten",
    "neutral": true,
    "fbs_vs_fbs": true,
    "model": {
-    "home_margin": 7.5,
-    "home_win": 0.678,
-    "total": 46.0,
-    "over": 0.498,
-    "home_cover": 0.499
+    "home_margin": -1.9,
+    "home_win": 0.454,
+    "total": 53.4,
+    "over": 0.504,
+    "home_cover": 0.497
    },
    "vegas": {
-    "home_margin": 14.0,
-    "home_win": 0.832,
+    "home_margin": 1.5,
+    "home_win": 0.504,
     "total": 38.5,
-    "over": 0.489,
-    "home_moneyline": -650.0,
-    "away_moneyline": 470.0
+    "over": 0.478,
+    "home_moneyline": -112.0,
+    "away_moneyline": -108.0
    },
    "final": null
   }
  ],
  "record": {
   "season": {
-   "games": 446,
+   "games": 451,
    "winners": {
-    "right": 309,
-    "picked": 445
+    "right": 313,
+    "picked": 450
    },
    "ats": {
-    "win": 214,
-    "loss": 217,
+    "win": 218,
+    "loss": 218,
     "push": 10
    },
    "over_under": {
-    "win": 205,
+    "win": 210,
     "loss": 231,
     "push": 0
    },
    "spread_miss": {
     "model": 12.3,
     "vegas": 11.8,
-    "games": 446
+    "games": 451
    },
    "total_miss": {
-    "model": 13.1,
+    "model": 13.0,
     "vegas": 12.6,
-    "games": 446
+    "games": 451
    }
   },
   "weeks": [
    {
     "week": 14,
-    "games": 5,
+    "games": 10,
     "winners": {
-     "right": 4,
-     "picked": 5
+     "right": 8,
+     "picked": 10
     },
     "ats": {
-     "win": 2,
-     "loss": 3,
+     "win": 6,
+     "loss": 4,
      "push": 0
     },
     "over_under": {
-     "win": 3,
+     "win": 8,
      "loss": 2,
      "push": 0
     },
     "spread_miss": {
-     "model": 10.4,
-     "vegas": 9.8,
-     "games": 5
+     "model": 9.0,
+     "vegas": 10.0,
+     "games": 10
     },
     "total_miss": {
      "model": 9.0,
-     "vegas": 11.1,
-     "games": 5
+     "vegas": 12.1,
+     "games": 10
     }
    },
    {
@@ -553,6 +295,136 @@
  },
  "results": [
   {
+   "id": 401869534,
+   "week": 14,
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "away": "Indiana",
+   "home": "UCLA",
+   "final": {
+    "away": 21,
+    "home": 31
+   },
+   "model": {
+    "home_margin": -7.5,
+    "home_win": 0.322,
+    "total": 46.0
+   },
+   "vegas": {
+    "home_margin": -14.0,
+    "home_win": 0.173,
+    "total": 38.5
+   },
+   "winner": false,
+   "ats": "win",
+   "over_under": "win",
+   "review": "UCLA beat Indiana 31\u201321. The model had Indiana by 7.5, so it was 17.5 points off. UCLA did 18 points better than expected. Biggest reasons: efficiency, worth about 16 points. UCLA succeeded on 43% of its plays and Indiana on 34%, which usually means UCLA by 8; and turnovers, worth about 7 points. Indiana had 2 turnovers and UCLA 0.",
+   "total_review": "Total points: 52, against the model's 46.0 and the market's 38.5, so 6.0 more than the model expected. Close: within a touchdown."
+  },
+  {
+   "id": 401869532,
+   "week": 14,
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "away": "North Texas",
+   "home": "UTSA",
+   "final": {
+    "away": 38,
+    "home": 39
+   },
+   "model": {
+    "home_margin": 6.0,
+    "home_win": 0.645,
+    "total": 60.8
+   },
+   "vegas": {
+    "home_margin": 7.5,
+    "home_win": 0.714,
+    "total": 54.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "win",
+   "review": "UTSA beat North Texas 39\u201338. The model had UTSA by 6.0, so it was 5.0 points off. Close: within a touchdown.",
+   "total_review": "Total points: 77, against the model's 60.8 and the market's 54.5, so 16.2 more than the model expected. Biggest reasons: big plays, worth about 8 points. The teams had 7 plays of 20+ yards; and finishing drives, worth about 5 points. The teams scored 58 points on 12 trips inside the 40. Another 25 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+  },
+  {
+   "id": 401869545,
+   "week": 14,
+   "kickoff": "2026-12-05T16:00:00-05:00",
+   "away": "Texas",
+   "home": "Georgia",
+   "final": {
+    "away": 17,
+    "home": 34
+   },
+   "model": {
+    "home_margin": 10.8,
+    "home_win": 0.748,
+    "total": 49.1
+   },
+   "vegas": {
+    "home_margin": 9.5,
+    "home_win": 0.757,
+    "total": 44.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "win",
+   "review": "Georgia beat Texas 34\u201317. The model had Georgia by 10.8, so it was 6.2 points off. Close: within a touchdown.",
+   "total_review": "Total points: 51, against the model's 49.1 and the market's 44.5, so 1.9 more than the model expected. Close: within a touchdown."
+  },
+  {
+   "id": 401869536,
+   "week": 14,
+   "kickoff": "2026-12-05T12:00:00-05:00",
+   "away": "Toledo",
+   "home": "Buffalo",
+   "final": {
+    "away": 17,
+    "home": 16
+   },
+   "model": {
+    "home_margin": -8.8,
+    "home_win": 0.292,
+    "total": 48.7
+   },
+   "vegas": {
+    "home_margin": -7.5,
+    "home_win": 0.282,
+    "total": 49.5
+   },
+   "winner": true,
+   "ats": "loss",
+   "over_under": "win",
+   "review": "Toledo beat Buffalo 17\u201316. The model had Toledo by 8.8, so it was 7.8 points off. Buffalo did 8 points better than expected. Main reason: finishing drives, worth about 6 points. Buffalo scored 14 points on 3 trips inside the 40, and Toledo 17 on 7.",
+   "total_review": "Total points: 33, against the model's 48.7 and the market's 49.5, so 15.7 fewer than the model expected. Biggest reasons: efficiency, worth about 12 points. The offenses succeeded on 30% and 38% of their plays, which usually means about 37 points; and finishing drives, worth about 5 points. The teams scored 31 points on 10 trips inside the 40. Another 10 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
+  },
+  {
+   "id": 401858318,
+   "week": 14,
+   "kickoff": "2026-12-05T12:00:00-05:00",
+   "away": "Wake Forest",
+   "home": "Miami",
+   "final": {
+    "away": 34,
+    "home": 31
+   },
+   "model": {
+    "home_margin": -1.5,
+    "home_win": 0.462,
+    "total": 60.3
+   },
+   "vegas": {
+    "home_margin": 3.5,
+    "home_win": 0.6,
+    "total": 58.5
+   },
+   "winner": true,
+   "ats": "win",
+   "over_under": "win",
+   "review": "Wake Forest beat Miami 34\u201331. The model had Wake Forest by 1.5, so it was 1.5 points off. Close: within a touchdown.",
+   "total_review": "Total points: 65, against the model's 60.3 and the market's 58.5, so 4.7 more than the model expected. Close: within a touchdown."
+  },
+  {
    "id": 401874049,
    "week": 14,
    "kickoff": "2026-12-04T21:00:00-05:00",
@@ -575,8 +447,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "New Mexico beat North Dakota State 30\u201327. The model had New Mexico by 15.3, so it was 12.3 points off. North Dakota State did 12 points better than expected. Main reason: efficiency, worth about 6 points. North Dakota State succeeded on 25% of its plays and New Mexico on 34%, which usually means New Mexico by 9. Another 8 points don't show up in these stats: things like field position, kicking, penalties or late-game situations.",
+   "total_review": "Total points: 57, against the model's 48.6 and the market's 39.5, so 8.4 more than the model expected. Main reason: big plays, worth about 9 points. The teams had 8 plays of 20+ yards. Another 20 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401869542,
@@ -601,8 +473,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Boise State beat San Diego State 28\u201317. The model had Boise State by 15.6, so it was 4.6 points off. Close: within a touchdown.",
+   "total_review": "Total points: 45, against the model's 56.4 and the market's 57.5, so 11.4 fewer than the model expected. Main reason: efficiency, worth about 4 points. The offenses succeeded on 50% and 33% of their plays, which usually means about 52 points. Another 19 points don't show up in these stats: things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401869533,
@@ -627,8 +499,8 @@
    "winner": true,
    "ats": "loss",
    "over_under": "win",
-   "review": null,
-   "total_review": null
+   "review": "Utah beat Texas Tech 34\u201333. The model had Utah by 4.4, so it was 3.4 points off. Close: within a touchdown.",
+   "total_review": "Total points: 67, against the model's 62.8 and the market's 61.5, so 4.2 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401869546,
@@ -653,8 +525,8 @@
    "winner": true,
    "ats": "win",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Georgia Southern beat Louisiana Tech 41\u201317. The model had Georgia Southern by 11.9, so it was 12.1 points off. Georgia Southern did 12 points better than expected. Main reason: defensive and return touchdowns, worth about 5 points. Georgia Southern scored 1 on defense or special teams.",
+   "total_review": "Total points: 58, against the model's 52.0 and the market's 52.5, so 6.0 more than the model expected. Close: within a touchdown."
   },
   {
    "id": 401869535,
@@ -679,8 +551,8 @@
    "winner": false,
    "ats": "loss",
    "over_under": "loss",
-   "review": null,
-   "total_review": null
+   "review": "Jacksonville State beat Liberty 20\u201317. The model had Liberty by 16.6, so it was 19.6 points off. Jacksonville State did 20 points better than expected. Main reason: efficiency, worth about 26 points. Jacksonville State succeeded on 54% of its plays and Liberty on 47%, which usually means Jacksonville State by 9.",
+   "total_review": "Total points: 37, against the model's 52.1 and the market's 51.5, so 15.1 fewer than the model expected. Main reason: nothing in these stats stands out, so it came down to things like field position, kicking, penalties or late-game situations."
   },
   {
    "id": 401864547,
@@ -12152,11 +12024,11 @@
  "report": {
   "differs": {
    "season": {
-    "games": 36,
-    "model_won": 14,
-    "rate": 0.389,
-    "model_said": 0.56,
-    "vegas_said": 0.439
+    "games": 37,
+    "model_won": 15,
+    "rate": 0.405,
+    "model_said": 0.559,
+    "vegas_said": 0.438
    },
    "benchmark": {
     "games": 379,
@@ -12209,31 +12081,31 @@
    ]
   },
   "season": {
-   "games": 446,
-   "winners": 0.695,
+   "games": 451,
+   "winners": 0.696,
    "brier": 0.198,
    "margin_miss": 12.3,
-   "total_miss": 13.1,
+   "total_miss": 13.0,
    "vegas_margin_miss": 11.8,
    "vegas_total_miss": 12.6,
    "calibration": [
     {
      "label": "50\u201360%",
-     "games": 97,
+     "games": 98,
      "predicted": 0.554,
-     "actual": 0.536
+     "actual": 0.541
     },
     {
      "label": "60\u201370%",
-     "games": 118,
+     "games": 120,
      "predicted": 0.654,
-     "actual": 0.636
+     "actual": 0.633
     },
     {
      "label": "70\u201380%",
-     "games": 97,
-     "predicted": 0.751,
-     "actual": 0.742
+     "games": 99,
+     "predicted": 0.75,
+     "actual": 0.747
     },
     {
      "label": "80\u201390%",
@@ -12322,13 +12194,13 @@
    },
    {
     "week": 14,
-    "games": 5,
+    "games": 10,
     "winners": 0.8,
-    "brier": 0.197,
-    "margin_miss": 10.4,
+    "brier": 0.193,
+    "margin_miss": 9.0,
     "total_miss": 9.0,
-    "vegas_margin_miss": 9.8,
-    "vegas_total_miss": 11.1
+    "vegas_margin_miss": 10.0,
+    "vegas_total_miss": 12.1
    }
   ]
  }

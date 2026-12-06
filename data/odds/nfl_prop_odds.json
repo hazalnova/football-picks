@@ -1,14 +1,10 @@
 {
  "credits": {
-  "checked": "2026-12-06T13:36+00:00",
-  "remaining": "368",
-  "used": "132"
+  "checked": "2026-12-06T20:48+00:00",
+  "remaining": "367",
+  "used": "133"
  },
  "games": {
-  "2026_12_CHI_DET": {
-   "event_id": "9b825e6518156008da499be041975fdd",
-   "kickoff": "2026-11-26T13:00:00-05:00"
-  },
   "2026_12_NO_CIN": {
    "event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
    "kickoff": "2026-11-29T13:00:00-05:00"
@@ -3381,6 +3377,485 @@
    }
   },
   "2026_13_CAR_MIN": {
+   "alternate": {
+    "fetched": {
+     "rushing_yards": "2026-12-06T20:48+00:00"
+    },
+    "lines": {
+     "aaron jones|rushing_yards": {
+      "109.5": {
+       "betonlineag": 2300,
+       "bovada": 2300,
+       "draftkings": 2400,
+       "fanduel": 1500
+      },
+      "119.5": {
+       "betonlineag": 4200,
+       "draftkings": 3300
+      },
+      "124.5": {
+       "betmgm": 1650,
+       "bovada": 3300
+      },
+      "14.5": {
+       "bovada": -1200,
+       "draftkings": -1320,
+       "fanduel": -1600
+      },
+      "149.5": {
+       "bovada": 4500
+      },
+      "19.5": {
+       "betonlineag": -556,
+       "bovada": -600,
+       "draftkings": -640,
+       "fanduel": -700
+      },
+      "24.5": {
+       "betmgm": -525,
+       "bovada": -360,
+       "draftkings": -365,
+       "fanduel": -420
+      },
+      "29.5": {
+       "betonlineag": -238,
+       "betrivers": -235,
+       "bovada": -240,
+       "draftkings": -229,
+       "fanduel": -260
+      },
+      "39.5": {
+       "betonlineag": -115,
+       "betrivers": -117,
+       "bovada": -120,
+       "draftkings": -111,
+       "fanduel": -122
+      },
+      "49.5": {
+       "betmgm": 130,
+       "betonlineag": 134,
+       "betrivers": 150,
+       "bovada": 155,
+       "draftkings": 166,
+       "fanduel": 154
+      },
+      "59.5": {
+       "betonlineag": 210,
+       "bovada": 270,
+       "draftkings": 285,
+       "fanduel": 250
+      },
+      "69.5": {
+       "betonlineag": 320,
+       "bovada": 445,
+       "draftkings": 453,
+       "fanduel": 400
+      },
+      "74.5": {
+       "betmgm": 425
+      },
+      "79.5": {
+       "betonlineag": 500,
+       "bovada": 700,
+       "draftkings": 710,
+       "fanduel": 630
+      },
+      "89.5": {
+       "betonlineag": 800,
+       "bovada": 1100,
+       "draftkings": 1100,
+       "fanduel": 880
+      },
+      "99.5": {
+       "betmgm": 1050,
+       "betonlineag": 1350,
+       "bovada": 1600,
+       "draftkings": 1680,
+       "fanduel": 1200
+      }
+     },
+     "bryce young|rushing_yards": {
+      "14.5": {
+       "draftkings": 536,
+       "fanduel": 580
+      },
+      "19.5": {
+       "draftkings": 920,
+       "fanduel": 920
+      },
+      "2.5": {
+       "draftkings": -121
+      },
+      "24.5": {
+       "betmgm": 700,
+       "draftkings": 1520
+      },
+      "29.5": {
+       "draftkings": 2100
+      },
+      "39.5": {
+       "draftkings": 3500
+      },
+      "4.5": {
+       "fanduel": 132
+      },
+      "49.5": {
+       "betmgm": 1800
+      },
+      "74.5": {
+       "betmgm": 2000
+      },
+      "9.5": {
+       "draftkings": 270,
+       "fanduel": 290
+      }
+     },
+     "chuba hubbard|rushing_yards": {
+      "100.5": {
+       "betonlineag": 199
+      },
+      "109.5": {
+       "bovada": 410,
+       "draftkings": 391,
+       "fanduel": 410
+      },
+      "110.5": {
+       "betonlineag": 260
+      },
+      "119.5": {
+       "draftkings": 561
+      },
+      "120.5": {
+       "betonlineag": 340
+      },
+      "124.5": {
+       "betmgm": 525,
+       "bovada": 725,
+       "fanduel": 680
+      },
+      "129.5": {
+       "draftkings": 800
+      },
+      "130.5": {
+       "betonlineag": 450
+      },
+      "139.5": {
+       "draftkings": 1120
+      },
+      "140.5": {
+       "betonlineag": 625
+      },
+      "149.5": {
+       "bovada": 1700,
+       "draftkings": 1640,
+       "fanduel": 1280
+      },
+      "150.5": {
+       "betonlineag": 825
+      },
+      "159.5": {
+       "draftkings": 2300
+      },
+      "169.5": {
+       "draftkings": 3100
+      },
+      "174.5": {
+       "bovada": 3300
+      },
+      "179.5": {
+       "draftkings": 3900
+      },
+      "199.5": {
+       "bovada": 4000
+      },
+      "29.5": {
+       "draftkings": -2200
+      },
+      "39.5": {
+       "bovada": -800,
+       "draftkings": -790,
+       "fanduel": -650
+      },
+      "49.5": {
+       "betmgm": -450,
+       "bovada": -400,
+       "draftkings": -384,
+       "fanduel": -310
+      },
+      "50.5": {
+       "betonlineag": -270
+      },
+      "59.5": {
+       "betrivers": -240,
+       "bovada": -230,
+       "draftkings": -212,
+       "fanduel": -182
+      },
+      "60.5": {
+       "betonlineag": -172
+      },
+      "69.5": {
+       "betrivers": -134,
+       "bovada": -135,
+       "draftkings": -129,
+       "fanduel": -110
+      },
+      "70.5": {
+       "betonlineag": -112
+      },
+      "72.5": {
+       "draftkings": -113
+      },
+      "74.5": {
+       "betmgm": -110
+      },
+      "79.5": {
+       "betrivers": 118,
+       "bovada": 115,
+       "draftkings": 121,
+       "fanduel": 142
+      },
+      "80.5": {
+       "betonlineag": 116
+      },
+      "89.5": {
+       "betrivers": 180,
+       "bovada": 180,
+       "draftkings": 182,
+       "fanduel": 205
+      },
+      "90.5": {
+       "betonlineag": 152
+      },
+      "99.5": {
+       "betmgm": 230,
+       "bovada": 275,
+       "draftkings": 267,
+       "fanduel": 300
+      }
+     },
+     "jonathon brooks|rushing_yards": {
+      "14.5": {
+       "bovada": 245,
+       "draftkings": 271,
+       "fanduel": 225
+      },
+      "15.5": {
+       "betonlineag": 173
+      },
+      "19.5": {
+       "bovada": 395,
+       "draftkings": 460,
+       "fanduel": 360
+      },
+      "24.5": {
+       "betmgm": 600,
+       "bovada": 575,
+       "draftkings": 720,
+       "fanduel": 520
+      },
+      "25.5": {
+       "betonlineag": 370
+      },
+      "29.5": {
+       "bovada": 850,
+       "draftkings": 1040,
+       "fanduel": 700
+      },
+      "35.5": {
+       "betonlineag": 800
+      },
+      "39.5": {
+       "bovada": 1600,
+       "draftkings": 1780
+      },
+      "4.5": {
+       "bovada": -165,
+       "fanduel": -166
+      },
+      "45.5": {
+       "betonlineag": 2000
+      },
+      "49.5": {
+       "betmgm": 1600,
+       "bovada": 2500,
+       "draftkings": 2700
+      },
+      "59.5": {
+       "bovada": 3500,
+       "draftkings": 3600
+      },
+      "6.5": {
+       "draftkings": -105
+      },
+      "69.5": {
+       "bovada": 4000
+      },
+      "74.5": {
+       "betmgm": 2000
+      },
+      "79.5": {
+       "bovada": 4500
+      },
+      "9.5": {
+       "bovada": 140,
+       "draftkings": 150,
+       "fanduel": 134
+      }
+     },
+     "jordan mason|rushing_yards": {
+      "108.5": {
+       "betonlineag": 625
+      },
+      "109.5": {
+       "bovada": 825,
+       "draftkings": 710,
+       "fanduel": 850
+      },
+      "118.5": {
+       "betonlineag": 1000
+      },
+      "119.5": {
+       "draftkings": 1020
+      },
+      "124.5": {
+       "betmgm": 1100,
+       "bovada": 1400,
+       "fanduel": 1280
+      },
+      "128.5": {
+       "betonlineag": 1600
+      },
+      "129.5": {
+       "draftkings": 1380
+      },
+      "138.5": {
+       "betonlineag": 2600
+      },
+      "139.5": {
+       "draftkings": 1900
+      },
+      "14.5": {
+       "draftkings": -2900
+      },
+      "149.5": {
+       "bovada": 3000,
+       "draftkings": 2600
+      },
+      "159.5": {
+       "draftkings": 3400
+      },
+      "174.5": {
+       "bovada": 4000
+      },
+      "19.5": {
+       "draftkings": -1500
+      },
+      "24.5": {
+       "betmgm": -2500,
+       "bovada": -1400,
+       "draftkings": -900,
+       "fanduel": -1200
+      },
+      "29.5": {
+       "bovada": -850,
+       "draftkings": -589,
+       "fanduel": -650
+      },
+      "38.5": {
+       "betonlineag": -400
+      },
+      "39.5": {
+       "betrivers": -286,
+       "bovada": -360,
+       "draftkings": -298,
+       "fanduel": -290
+      },
+      "48.5": {
+       "betonlineag": -204
+      },
+      "49.5": {
+       "betmgm": -185,
+       "betrivers": -155,
+       "bovada": -190,
+       "draftkings": -172,
+       "fanduel": -154
+      },
+      "58.5": {
+       "betonlineag": -114,
+       "draftkings": -110
+      },
+      "59.5": {
+       "betrivers": 108,
+       "bovada": -115,
+       "draftkings": -105,
+       "fanduel": 114
+      },
+      "68.5": {
+       "betonlineag": 129
+      },
+      "69.5": {
+       "betrivers": 170,
+       "bovada": 150,
+       "draftkings": 151,
+       "fanduel": 182
+      },
+      "74.5": {
+       "betmgm": 200
+      },
+      "78.5": {
+       "betonlineag": 190
+      },
+      "79.5": {
+       "bovada": 235,
+       "draftkings": 230,
+       "fanduel": 280
+      },
+      "88.5": {
+       "betonlineag": 280
+      },
+      "89.5": {
+       "bovada": 370,
+       "draftkings": 345,
+       "fanduel": 410
+      },
+      "98.5": {
+       "betonlineag": 425
+      },
+      "99.5": {
+       "betmgm": 525,
+       "bovada": 550,
+       "draftkings": 498,
+       "fanduel": 630
+      }
+     },
+     "kirk cousins|rushing_yards": {
+      "0.5": {
+       "draftkings": 102
+      },
+      "14.5": {
+       "draftkings": 740,
+       "fanduel": 640
+      },
+      "19.5": {
+       "draftkings": 1280
+      },
+      "24.5": {
+       "draftkings": 2000
+      },
+      "29.5": {
+       "draftkings": 3000
+      },
+      "4.5": {
+       "fanduel": 178
+      },
+      "9.5": {
+       "draftkings": 405,
+       "fanduel": 360
+      }
+     }
+    }
+   },
    "event_id": "c186c605febd6370b292469c9151cfb3",
    "kickoff": "2026-12-06T16:25:00-05:00",
    "standard": {
