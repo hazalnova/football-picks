@@ -1,6 +1,6 @@
 {
  "kind": "top_picks",
- "updated": "2026-12-07T18:10-05:00",
+ "updated": "2026-12-07T18:52-05:00",
  "settings": {
   "list_size": 5,
   "props_per_stat": 2,
@@ -201,10 +201,10 @@
       "stat": null,
       "line": null,
       "chance": 0.654,
-      "vegas_chance": 0.701,
-      "price": -269,
+      "vegas_chance": 0.697,
+      "price": -264,
       "books": null,
-      "edge": -0.075,
+      "edge": -0.071,
       "result": null,
       "actual": null,
       "key": "NFL|likely|2026_13_DAL_SEA|winner|home|||"
@@ -491,10 +491,10 @@
       "stat": null,
       "line": null,
       "chance": 0.346,
-      "vegas_chance": 0.299,
-      "price": 221,
+      "vegas_chance": 0.303,
+      "price": 217,
       "books": null,
-      "edge": 0.034,
+      "edge": 0.031,
       "result": null,
       "actual": null,
       "key": "NFL|risky|2026_13_DAL_SEA|winner|away|||"

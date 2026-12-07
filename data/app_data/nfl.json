@@ -1,6 +1,6 @@
 {
  "league": "NFL",
- "updated": "2026-12-07T18:10-05:00",
+ "updated": "2026-12-07T18:52-05:00",
  "season": 2026,
  "week": 13,
  "week_label": "Week 13",
@@ -471,11 +471,11 @@
    },
    "vegas": {
     "home_margin": 6.0,
-    "home_win": 0.701,
+    "home_win": 0.697,
     "total": 51.5,
-    "over": 0.49,
-    "home_moneyline": -269,
-    "away_moneyline": 221
+    "over": 0.484,
+    "home_moneyline": -264,
+    "away_moneyline": 217
    },
    "quarterbacks": {
     "away": "Dak Prescott",
@@ -1120,9 +1120,9 @@
    }
   ],
   "always_under": {
-   "props": 1642,
-   "wins": 880,
-   "rate": 0.536
+   "props": 1881,
+   "wins": 982,
+   "rate": 0.522
   },
   "promote_min": 400,
   "promote_margin": 0.02,
@@ -1130,10 +1130,10 @@
    {
     "variant": "props_v1",
     "about": "Older games fade 15% a game, and last season counts for 60% at the start of this one.",
-    "props": 1642,
-    "wins": 868,
-    "rate": 0.529,
-    "miss": 18.5,
+    "props": 1881,
+    "wins": 996,
+    "rate": 0.53,
+    "miss": 18.9,
     "test_miss": 18.08,
     "test_log_loss": 0.6642,
     "live": false
@@ -1141,10 +1141,10 @@
    {
     "variant": "this_season",
     "about": "Each player starts the season from his position's average, not last season.",
-    "props": 1642,
-    "wins": 841,
-    "rate": 0.512,
-    "miss": 18.7,
+    "props": 1881,
+    "wins": 970,
+    "rate": 0.516,
+    "miss": 19.0,
     "test_miss": 18.68,
     "test_log_loss": 0.6527,
     "live": false
@@ -1152,10 +1152,10 @@
    {
     "variant": "fast_fade",
     "about": "Older games fade 30% a game, and last season counts for 30%.",
-    "props": 1642,
-    "wins": 844,
-    "rate": 0.514,
-    "miss": 18.7,
+    "props": 1881,
+    "wins": 974,
+    "rate": 0.518,
+    "miss": 19.0,
     "test_miss": 18.41,
     "test_log_loss": 0.654,
     "live": false
@@ -1163,10 +1163,10 @@
    {
     "variant": "long_memory",
     "about": "Older games fade 8% a game, and last season counts for 70%.",
-    "props": 1642,
-    "wins": 893,
-    "rate": 0.544,
-    "miss": 18.5,
+    "props": 1881,
+    "wins": 1019,
+    "rate": 0.542,
+    "miss": 18.8,
     "test_miss": 17.91,
     "test_log_loss": 0.6661,
     "live": true
