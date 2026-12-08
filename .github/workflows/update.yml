@@ -1,15 +1,16 @@
 name: Update picks
 
 on:
-  schedule:
-    # GitHub schedules use UTC, and lately GitHub has started scheduled runs 4 to 11 hours late. So each one is set
-    # well before it's needed: even 11 hours late, it still finishes before the games it's for. Times below are CST
-    # (Nov to mid-March); during daylight time they're an hour later.
-    - cron: "17 8 * * 2"    # Tuesday 2:17 AM: post-game review, then this week's college picks
-    - cron: "17 8 * * 4"    # Thursday 2:17 AM: review, NFL picks before Thursday night, fresh college lines
-    - cron: "17 3 * * 6"    # Friday 9:17 PM: fresh college lines before the Saturday games
-    - cron: "17 4 * * 0"    # Saturday 10:17 PM: NFL props with the final injury reports, before Sunday's games
-    - cron: "17 10 * * 1"   # Monday 4:17 AM: grade Sunday's NFL games, refresh Monday night's game
+  # Scheduled runs were turned off on Dec 8, 2026. To turn them back on, uncomment these lines.
+  # schedule:
+  #   # GitHub schedules use UTC, and lately GitHub has started scheduled runs 4 to 11 hours late. So each one is set
+  #   # well before it's needed: even 11 hours late, it still finishes before the games it's for. Times below are CST
+  #   # (Nov to mid-March); during daylight time they're an hour later.
+  #   - cron: "17 8 * * 2"    # Tuesday 2:17 AM: post-game review, then this week's college picks
+  #   - cron: "17 8 * * 4"    # Thursday 2:17 AM: review, NFL picks before Thursday night, fresh college lines
+  #   - cron: "17 3 * * 6"    # Friday 9:17 PM: fresh college lines before the Saturday games
+  #   - cron: "17 4 * * 0"    # Saturday 10:17 PM: NFL props with the final injury reports, before Sunday's games
+  #   - cron: "17 10 * * 1"   # Monday 4:17 AM: grade Sunday's NFL games, refresh Monday night's game
   workflow_dispatch:
     inputs:
       league:

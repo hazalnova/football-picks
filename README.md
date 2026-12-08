@@ -6,7 +6,9 @@ NFL and college football predictions: winners, spreads, totals and NFL player pr
 
 ## What runs when
 
-The **Update picks** workflow (in the **Actions** tab) runs on this schedule. Lately GitHub has been starting scheduled runs 4 to 11 hours late, so each one is set well before it's needed, and even 11 hours late it finishes before the games it's for. Times are Central:
+**Scheduled runs are off as of Dec 8, 2026.** The website stays up with the last update, and **Run workflow** still works by hand. To turn the schedule back on, uncomment the `schedule:` lines at the top of `.github/workflows/update.yml`.
+
+When it was on, the **Update picks** workflow (in the **Actions** tab) ran on this schedule. Lately GitHub has been starting scheduled runs 4 to 11 hours late, so each one is set well before it's needed, and even 11 hours late it finishes before the games it's for. Times are Central:
 
 | Set for | What runs |
 |---|---|
