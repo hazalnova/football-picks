@@ -178,6 +178,7 @@ table.data tr:last-child td { border-bottom: 0; }
 .range .span { position: absolute; top: 0; bottom: 0; background: var(--model-soft); border-radius: 999px; }
 .range .mid { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--model); }
 .player small { color: var(--muted); }
+.player .tag.up { display: inline-block; margin-top: 4px; white-space: normal; color: var(--model); border-color: currentColor; text-transform: none; letter-spacing: 0; }
 
 /* Top picks */
 .callout { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--flag); border-radius: var(--radius); padding: 12px 16px; margin: 4px 0 6px; max-width: 900px; }
@@ -735,7 +736,8 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
     const anyLines = rows.some((p) => lineOf(p) != null);
     const anyPrices = rows.some((p) => p.over_price != null);
     const body = rows.map((p) => `<tr>
-        <td class="player">${esc(p.player)} <small>${esc(p.position || "")}</small></td><td>${esc(p.team)}</td><td>${esc(p.opp)}</td>
+        <td class="player">${esc(p.player)} <small>${esc(p.position || "")}</small>${p.without && p.without.length
+          ? `<br><span class="tag up" title="Their ${p.stat === "rushing_yards" ? "carries" : "targets"} go to the teammates who play">+${Math.round(p.volume_up * 100)}% volume: ${esc(p.without.join(", "))} out</span>` : ""}</td><td>${esc(p.team)}</td><td>${esc(p.opp)}</td>
         <td class="num">${p.projection ?? "–"}</td><td class="num">${p.line_50_50 ?? "–"}</td>
         <td class="num">${p.low}–${p.high}</td>
         <td><span class="range" aria-hidden="true"><span class="span" style="left:${(100 * p.low / max).toFixed(1)}%;width:${(100 * (p.high - p.low) / max).toFixed(1)}%"></span><span class="mid" style="left:${(100 * p.line_50_50 / max).toFixed(1)}%"></span></span></td>
