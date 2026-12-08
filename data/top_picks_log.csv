@@ -458,19 +458,50 @@ logged_at_et,league,list,season,week,game_id,kickoff,matchup,kind,pick,side,team
 2026-12-06 15:48,NFL,props_likely,2026,13,2026_13_CAR_MIN,2026-12-06T16:25:00-05:00,CAR at MIN,prop,Chuba Hubbard 50+ rushing yards,at least,CAR,MIN,00-0036555,Chuba Hubbard,rushing_yards,50.0,0.723,,-392,4,-0.074,hit,51.0
 2026-12-06 15:48,NFL,props_risky,2026,13,2026_13_BUF_NE,2026-12-06T16:25:00-05:00,BUF at NE,prop,James Cook 100+ rushing yards,at least,BUF,NE,00-0037248,James Cook,rushing_yards,100.0,0.362,,131,6,-0.071,miss,53.0
 2026-12-06 15:48,NFL,value,2026,13,2026_13_HOU_PIT,2026-12-06T20:20:00-05:00,HOU at PIT,total,Over 36.5,over,,,,,,36.5,0.54,,-110,,0.016,miss,23.0
-2026-12-07 19:29,NFL,likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,winner,SEA to win,home,SEA,DAL,,,,,0.654,0.697,-264,,-0.071,,
-2026-12-07 19:29,NFL,value,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,total,Under 51.5,under,,,,,,51.5,0.528,,-110,,0.004,,
-2026-12-07 19:29,NFL,risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,winner,DAL to win,away,DAL,SEA,,,,,0.346,0.303,217,,0.031,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 5+ receptions,at least,DAL,SEA,00-0036358,CeeDee Lamb,receptions,5.0,0.716,,-715,4,-0.161,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 50+ receiving yards,at least,DAL,SEA,00-0036358,CeeDee Lamb,receiving_yards,50.0,0.769,,-550,5,-0.077,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Dak Prescott 200+ passing yards,at least,DAL,SEA,00-0033077,Dak Prescott,passing_yards,200.0,0.82,,-475,5,-0.006,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 4+ receptions,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receptions,4.0,0.795,,-1900,1,-0.155,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 60+ receiving yards,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receiving_yards,60.0,0.757,,-1100,3,-0.16,,
-2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Sam Darnold 200+ passing yards,at least,SEA,DAL,00-0034869,Sam Darnold,passing_yards,200.0,0.783,,-398,5,-0.016,,
-2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 100+ receiving yards,at least,DAL,SEA,00-0036358,CeeDee Lamb,receiving_yards,100.0,0.371,,155,5,-0.021,,
-2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 9+ receptions,at least,DAL,SEA,00-0036358,CeeDee Lamb,receptions,9.0,0.252,,184,5,-0.1,,
-2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Dak Prescott 300+ passing yards,at least,DAL,SEA,00-0033077,Dak Prescott,passing_yards,300.0,0.321,,235,5,0.022,,
-2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 125+ receiving yards,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receiving_yards,125.0,0.318,,115,3,-0.147,,
-2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 8+ receptions,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receptions,8.0,0.318,,-137,5,-0.26,,
-2026-12-07 19:29,College,likely,2026,15,401862844,2026-12-12T15:00:00-05:00,Navy at Army,winner,Navy to win,away,Navy,Army,,,,,0.546,0.5,-110,,0.022,,
-2026-12-07 19:29,College,value,2026,15,401862844,2026-12-12T15:00:00-05:00,Navy at Army,spread,Navy −1.5,away,Navy,Army,,,,-1.5,0.505,,-110,,-0.019,,
+2026-12-07 19:29,NFL,likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,winner,SEA to win,home,SEA,DAL,,,,,0.654,0.697,-264,,-0.071,hit,26.0
+2026-12-07 19:29,NFL,value,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,total,Under 51.5,under,,,,,,51.5,0.528,,-110,,0.004,hit,46.0
+2026-12-07 19:29,NFL,risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,winner,DAL to win,away,DAL,SEA,,,,,0.346,0.303,217,,0.031,miss,-26.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 5+ receptions,at least,DAL,SEA,00-0036358,CeeDee Lamb,receptions,5.0,0.716,,-715,4,-0.161,hit,5.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 50+ receiving yards,at least,DAL,SEA,00-0036358,CeeDee Lamb,receiving_yards,50.0,0.769,,-550,5,-0.077,hit,99.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Dak Prescott 200+ passing yards,at least,DAL,SEA,00-0033077,Dak Prescott,passing_yards,200.0,0.82,,-475,5,-0.006,miss,193.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 4+ receptions,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receptions,4.0,0.795,,-1900,1,-0.155,miss,2.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 60+ receiving yards,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receiving_yards,60.0,0.757,,-1100,3,-0.16,miss,32.0
+2026-12-07 19:29,NFL,props_likely,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Sam Darnold 200+ passing yards,at least,SEA,DAL,00-0034869,Sam Darnold,passing_yards,200.0,0.783,,-398,5,-0.016,miss,137.0
+2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 100+ receiving yards,at least,DAL,SEA,00-0036358,CeeDee Lamb,receiving_yards,100.0,0.371,,155,5,-0.021,miss,99.0
+2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,CeeDee Lamb 9+ receptions,at least,DAL,SEA,00-0036358,CeeDee Lamb,receptions,9.0,0.252,,184,5,-0.1,miss,5.0
+2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Dak Prescott 300+ passing yards,at least,DAL,SEA,00-0033077,Dak Prescott,passing_yards,300.0,0.321,,235,5,0.022,miss,193.0
+2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 125+ receiving yards,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receiving_yards,125.0,0.318,,115,3,-0.147,miss,32.0
+2026-12-07 19:29,NFL,props_risky,2026,13,2026_13_DAL_SEA,2026-12-07T20:15:00-05:00,DAL at SEA,prop,Jaxon Smith-Njigba 8+ receptions,at least,SEA,DAL,00-0038543,Jaxon Smith-Njigba,receptions,8.0,0.318,,-137,5,-0.26,miss,2.0
+2026-12-08 10:14,NFL,risky,2026,14,2026_14_MIN_NE,2026-12-10T20:15:00-05:00,MIN at NE,winner,NE to win,home,NE,MIN,,,,,0.438,0.325,196,,0.1,,
+2026-12-08 10:14,College,likely,2026,15,401862844,2026-12-12T15:00:00-05:00,Navy at Army,winner,Navy to win,away,Navy,Army,,,,,0.546,0.5,-110,,0.022,,
+2026-12-08 10:14,College,value,2026,15,401862844,2026-12-12T15:00:00-05:00,Navy at Army,spread,Navy −1.5,away,Navy,Army,,,,-1.5,0.505,,-110,,-0.019,,
+2026-12-08 10:14,NFL,likely,2026,14,2026_14_CHI_MIA,2026-12-13T13:00:00-05:00,CHI at MIA,winner,CHI to win,away,CHI,MIA,,,,,0.867,0.925,-2500,,-0.095,,
+2026-12-08 10:14,NFL,likely,2026,14,2026_14_NO_CAR,2026-12-13T13:00:00-05:00,NO at CAR,winner,CAR to win,home,CAR,NO,,,,,0.698,0.686,-250,,-0.016,,
+2026-12-08 10:14,NFL,likely,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,winner,DET to win,home,DET,TEN,,,,,0.874,0.799,-493,,0.043,,
+2026-12-08 10:14,NFL,value,2026,14,2026_14_CHI_MIA,2026-12-13T13:00:00-05:00,CHI at MIA,total,Under 43.5,under,,,,,,43.5,0.533,,-110,,0.009,,
+2026-12-08 10:14,NFL,value,2026,14,2026_14_DEN_NYJ,2026-12-13T13:00:00-05:00,DEN at NYJ,spread,DEN −3,away,DEN,NYJ,,,,-3.0,0.524,,-110,,0.0,,
+2026-12-08 10:14,NFL,value,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,total,Under 54.5,under,,,,,,54.5,0.552,,-110,,0.028,,
+2026-12-08 10:14,NFL,risky,2026,14,2026_14_ATL_CLE,2026-12-13T13:00:00-05:00,ATL at CLE,winner,ATL to win,away,ATL,CLE,,,,,0.364,0.341,182,,0.009,,
+2026-12-08 10:14,NFL,risky,2026,14,2026_14_DEN_NYJ,2026-12-13T13:00:00-05:00,DEN at NYJ,winner,NYJ to win,home,NYJ,DEN,,,,,0.349,0.386,149,,-0.053,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_IND_PHI,2026-12-13T13:00:00-05:00,IND at PHI,prop,Anthony Richardson 60+ rushing yards,at least,IND,PHI,00-0039164,Anthony Richardson,rushing_yards,60.0,0.766,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Ja'Marr Chase 5+ receptions,at least,CIN,KC,00-0036900,Ja'Marr Chase,receptions,5.0,0.7,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Ja'Marr Chase 50+ receiving yards,at least,CIN,KC,00-0036900,Ja'Marr Chase,receiving_yards,50.0,0.752,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Joe Burrow 200+ passing yards,at least,CIN,KC,00-0036442,Joe Burrow,passing_yards,200.0,0.82,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,prop,Jahmyr Gibbs 60+ rushing yards,at least,DET,TEN,00-0039139,Jahmyr Gibbs,rushing_yards,60.0,0.764,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,prop,Jared Goff 250+ passing yards,at least,DET,TEN,00-0033106,Jared Goff,passing_yards,250.0,0.7,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Ja'Marr Chase 100+ receiving yards,at least,CIN,KC,00-0036900,Ja'Marr Chase,receiving_yards,100.0,0.345,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Ja'Marr Chase 8+ receptions,at least,CIN,KC,00-0036900,Ja'Marr Chase,receptions,8.0,0.315,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_KC_CIN,2026-12-13T13:00:00-05:00,KC at CIN,prop,Joe Burrow 300+ passing yards,at least,CIN,KC,00-0036442,Joe Burrow,passing_yards,300.0,0.32,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,prop,Carnell Tate 100+ receiving yards,at least,TEN,DET,00-0041438,Carnell Tate,receiving_yards,100.0,0.301,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_TEN_DET,2026-12-13T13:00:00-05:00,TEN at DET,prop,Jared Goff 325+ passing yards,at least,DET,TEN,00-0033106,Jared Goff,passing_yards,325.0,0.295,,,,,,
+2026-12-08 10:14,NFL,risky,2026,14,2026_14_LAC_LV,2026-12-13T16:05:00-05:00,LAC at LV,winner,LAC to win,away,LAC,LV,,,,,0.335,0.383,151,,-0.063,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_LAC_LV,2026-12-13T16:05:00-05:00,LAC at LV,prop,Fernando Mendoza 100+ rushing yards,at least,LV,LAC,00-0041562,Fernando Mendoza,rushing_yards,100.0,0.345,,,,,,
+2026-12-08 10:14,NFL,likely,2026,14,2026_14_LA_SF,2026-12-13T16:25:00-05:00,LA at SF,winner,SF to win,home,SF,LA,,,,,0.694,0.692,-257,,-0.026,,
+2026-12-08 10:14,NFL,likely,2026,14,2026_14_NYG_SEA,2026-12-13T16:25:00-05:00,NYG at SEA,winner,SEA to win,home,SEA,NYG,,,,,0.704,0.744,-343,,-0.07,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_NYG_SEA,2026-12-13T16:25:00-05:00,NYG at SEA,prop,Jaxon Smith-Njigba 4+ receptions,at least,SEA,NYG,00-0038543,Jaxon Smith-Njigba,receptions,4.0,0.78,,,,,,
+2026-12-08 10:14,NFL,props_likely,2026,14,2026_14_NYG_SEA,2026-12-13T16:25:00-05:00,NYG at SEA,prop,Jaxon Smith-Njigba 60+ receiving yards,at least,SEA,NYG,00-0038543,Jaxon Smith-Njigba,receiving_yards,60.0,0.717,,,,,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_NYG_SEA,2026-12-13T16:25:00-05:00,NYG at SEA,prop,Jaxon Smith-Njigba 8+ receptions,at least,SEA,NYG,00-0038543,Jaxon Smith-Njigba,receptions,8.0,0.278,,,,,,
+2026-12-08 10:14,NFL,value,2026,14,2026_14_BUF_GB,2026-12-13T20:20:00-05:00,BUF at GB,total,Under 49.5,under,,,,,,49.5,0.519,,-110,,-0.005,,
+2026-12-08 10:14,NFL,props_risky,2026,14,2026_14_BUF_GB,2026-12-13T20:20:00-05:00,BUF at GB,prop,James Cook 100+ rushing yards,at least,BUF,GB,00-0037248,James Cook,rushing_yards,100.0,0.355,,,,,,
+2026-12-08 10:14,NFL,value,2026,14,2026_14_PIT_JAX,2026-12-14T20:15:00-05:00,PIT at JAX,spread,PIT +6.5,away,PIT,JAX,,,,6.5,0.526,,-110,,0.002,,
+2026-12-08 10:14,NFL,risky,2026,14,2026_14_PIT_JAX,2026-12-14T20:15:00-05:00,PIT at JAX,winner,PIT to win,away,PIT,JAX,,,,,0.384,0.295,226,,0.077,,
