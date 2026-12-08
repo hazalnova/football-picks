@@ -261,9 +261,11 @@ def brief_for(league, app, top, lessons, ids):
                      f"over/under {ou['win']}-{ou['loss']}-{ou['push']}; average spread miss {rec['spread_miss']['model']} (Vegas {rec['spread_miss']['vegas']}).")
     graded = {k: r for k, r in L["record"].items() if r["graded"]}
     if graded:
-        lines.append("TOP PICKS RECORD THIS SEASON (hits vs. what the model's chances added up to): " + "; ".join(
-            f"{LIST_NAMES[k]} {r['hits']} of {r['graded']}, {r['expected']} expected"
-            + (f", {r['units']:+.2f} units" if r["units"] is not None else "") for k, r in graded.items()))
+        lines.append("TOP PICKS RECORD THIS SEASON (hits vs. what the model's chances and the sportsbooks' prices added up to; "
+                     "only the value list is meant as bets, the likely and risky lists show how likely things are): " + "; ".join(
+            f"{LIST_NAMES[k]} {r['hits']} of {r['graded']}, model expected {r['expected']}"
+            + (f", books expected {r['books_expected']} on {r['books_n']} with a price ({r['books_hits']} hit)" if r.get("books_expected") is not None else "")
+            + (f", {r['units']:+.2f} units" if k == "value" and r["units"] is not None else "") for k, r in graded.items()))
 
     tested = [c for c in read_json(APP / "situations.json", {}).get("checks", []) if c.get("league") == league and c.get("source") == "built in"]
     if tested:

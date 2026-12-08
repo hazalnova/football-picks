@@ -799,7 +799,7 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
     value: { title: "Best value against the sportsbook",
       how: (s) => `Spreads and totals where the model's chance is furthest above the ${pct1(breakEven(s.standard_price))} a bet at ${odds(s.standard_price)} needs to break even. These chances come from how the model's past disagreements with the sportsbooks really turned out, so they're small and honest. Moneylines are left out: the sportsbooks' win chances tested more accurate than the model's.` },
     risky: { title: "Risky but possible: underdogs",
-      how: (s) => `Teams the sportsbooks give ${pct(s.underdog_vegas_max)} or less to win that the model gives at least ${pct(s.underdog_model_min)}. They lose more often than not, but pay more when they win.` },
+      how: (s) => `Teams the sportsbooks give ${pct(s.underdog_vegas_max)} or less to win that the model gives at least ${pct(s.underdog_model_min)}. They lose more often than not, but pay more when they win. So far Vegas's chance, shown with each one, has been the more accurate of the two.` },
     props_likely: { title: "Most likely player milestones",
       how: (s) => `The biggest milestone each player reaches at least ${pct(s.likely_prop_min)} of the time, ${s.props_per_stat} per stat. Prices, when shown, are the middle of the sportsbooks' prices for that milestone.` },
     props_risky: { title: "Risky but possible: big games",
@@ -912,17 +912,20 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
     const rows = LIST_ORDER.filter((k) => L.record[k] && (L.record[k].graded || L.record[k].pushes || L.record[k].voids || (L.lists[k] || []).length))
       .map((k) => {
         const r = L.record[k];
-        const units = r.units == null ? "–" : (r.units >= 0 ? "+" : "−") + Math.abs(r.units).toFixed(2);
+        // Units only for the value list: the others are "how likely" lists, not bets
+        const units = k !== "value" || r.units == null ? "–" : (r.units >= 0 ? "+" : "−") + Math.abs(r.units).toFixed(2);
+        const books = r.graded && r.books_expected != null
+          ? r.books_expected.toFixed(1) + (r.books_n < r.graded ? `<sup>*</sup><br><small>${r.books_hits} hit of ${r.books_n}</small>` : "") : "–";
         return `<tr><td>${esc(LIST_INFO[k].title)}</td><td class="num">${r.graded}</td><td class="num">${r.hits}</td>
-          <td class="num">${r.graded ? r.expected.toFixed(1) : "–"}</td><td class="num">${units}</td></tr>`;
+          <td class="num">${r.graded ? r.expected.toFixed(1) : "–"}</td><td class="num">${books}</td><td class="num">${units}</td></tr>`;
       }).join("");
     const any = LIST_ORDER.some((k) => L.record[k] && L.record[k].graded);
     return `<h2>How the lists are doing</h2>
       <p class="note">${any ? "This season, graded after each game." : "Nothing graded yet. Each game's entries lock at kickoff and are graded once it's final."}
-        <b>Expected</b> is what the model's chances add up to: if the chances are honest, hits land near it over a season.
-        <b>Units</b> is the profit or loss from betting 1 unit on each pick at its price, with spreads and totals at the standard −110. Pushes and players who didn't play don't count.</p>
-      <div class="scroll"><table class="data fit"><thead><tr><th>List</th><th class="num">Graded</th><th class="num">Hits</th><th class="num">Expected</th><th class="num">Units</th></tr></thead>
-        <tbody>${rows}</tbody></table></div>`;
+        <b>Model expected</b> is what the model's chances add up to; <b>Books expected</b> is the same from the sportsbooks: Vegas's win chances for winners, 50% for spreads and totals, and the prices paid for milestones. Whichever lands closer to the hits was the better judge.</p>
+      <div class="scroll"><table class="data fit"><thead><tr><th>List</th><th class="num">Graded</th><th class="num">Hits</th><th class="num">Model expected</th><th class="num">Books expected</th><th class="num">Units</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>
+      <p class="note">The likely and risky lists show how likely things are, not bets, so they don't get a units total: when the books' prices already expect what happens, betting them just loses the books' cut. <b>Units</b>, for the value list only, is the profit or loss from 1 unit on each pick at −110. Pushes and players who didn't play don't count.${LIST_ORDER.some((k) => L.record[k] && L.record[k].graded && L.record[k].books_n < L.record[k].graded) ? " <sup>*</sup>Books expected covers only the picks that had a sportsbook price, so compare it with the hits under it." : ""}</p>`;
   }
 
   function lessonsBlock(league) {

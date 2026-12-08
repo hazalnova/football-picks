@@ -314,7 +314,24 @@ def record(rows):
         "voids": sum(r["result"] == "void" for r in rows),
         "units": round(units, 2) if priced else None,
         "priced": len(priced),
+        **books_expected(decided),
     }
+
+
+def books_expected(rows):
+    """What the sportsbooks expected for the same picks: Vegas's no-vig win chance for winners, 50% for a spread or
+    total at the standard price, and the break-even of the price paid for a milestone (which includes the books' cut)."""
+    chances, hits = [], 0
+    for r in rows:
+        before = len(chances)
+        if r.get("vegas_chance") is not None:
+            chances.append(r["vegas_chance"])
+        elif r["kind"] in ("spread", "total"):
+            chances.append(0.5)
+        elif r["price"] is not None:
+            chances.append(break_even(r["price"]))
+        hits += len(chances) > before and r["result"] == "hit"
+    return {"books_expected": round(sum(chances), 1) if chances else None, "books_n": len(chances), "books_hits": hits}
 
 
 def public(r):
@@ -373,7 +390,8 @@ def main():
         lines.append(f"  {league} {L['week_label']}: {counts or 'no lists (no upcoming games with lines)'}")
         for k, rec in L["record"].items():
             if rec["graded"]:
-                lines.append(f"    {k}: {rec['hits']} of {rec['graded']} hit, {rec['expected']} expected"
+                lines.append(f"    {k}: {rec['hits']} of {rec['graded']} hit, {rec['expected']} expected by the model, "
+                             f"{rec['books_expected']} by the books on {rec['books_n']} ({rec['books_hits']} hit)"
                              + (f", {rec['units']:+.2f} units" if rec["units"] is not None else ""))
     print("\n".join(lines))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
