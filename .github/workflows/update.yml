@@ -187,7 +187,19 @@ jobs:
         with:
           path: _site
 
+      # GitHub's Pages service sometimes can't find the files it was just handed ("Fetching artifact metadata
+      # failed"). When that happens, wait a minute and try once more.
       - name: Publish the website
         id: deploy
         if: ${{ !cancelled() }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before trying again
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
+        run: sleep 60
+
+      - name: Publish the website (second try)
+        id: deploy_retry
+        if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v5
