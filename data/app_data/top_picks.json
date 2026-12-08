@@ -1,6 +1,6 @@
 {
  "kind": "top_picks",
- "updated": "2026-12-07T18:52-05:00",
+ "updated": "2026-12-07T19:29-05:00",
  "settings": {
   "list_size": 5,
   "props_per_stat": 2,
@@ -1892,7 +1892,10 @@
      "pushes": 0,
      "voids": 0,
      "units": -9.09,
-     "priced": 52
+     "priced": 52,
+     "books_expected": 38.3,
+     "books_n": 52,
+     "books_hits": 34
     },
     "value": {
      "graded": 53,
@@ -1901,7 +1904,10 @@
      "pushes": 0,
      "voids": 0,
      "units": -7.18,
-     "priced": 53
+     "priced": 53,
+     "books_expected": 26.5,
+     "books_n": 53,
+     "books_hits": 24
     },
     "risky": {
      "graded": 39,
@@ -1910,7 +1916,10 @@
      "pushes": 0,
      "voids": 0,
      "units": -1.03,
-     "priced": 39
+     "priced": 39,
+     "books_expected": 13.7,
+     "books_n": 39,
+     "books_hits": 14
     },
     "props_likely": {
      "graded": 74,
@@ -1919,7 +1928,10 @@
      "pushes": 0,
      "voids": 1,
      "units": -4.46,
-     "priced": 63
+     "priced": 63,
+     "books_expected": 52.4,
+     "books_n": 63,
+     "books_hits": 49
     },
     "props_risky": {
      "graded": 71,
@@ -1928,7 +1940,10 @@
      "pushes": 0,
      "voids": 1,
      "units": -1.9,
-     "priced": 62
+     "priced": 62,
+     "books_expected": 24.7,
+     "books_n": 62,
+     "books_hits": 24
     }
    }
   },
@@ -2428,7 +2443,10 @@
      "pushes": 0,
      "voids": 0,
      "units": -0.11,
-     "priced": 54
+     "priced": 54,
+     "books_expected": 46.5,
+     "books_n": 54,
+     "books_hits": 48
     },
     "value": {
      "graded": 62,
@@ -2437,7 +2455,10 @@
      "pushes": 1,
      "voids": 0,
      "units": -2.82,
-     "priced": 63
+     "priced": 63,
+     "books_expected": 31.0,
+     "books_n": 62,
+     "books_hits": 31
     },
     "risky": {
      "graded": 51,
@@ -2446,7 +2467,10 @@
      "pushes": 0,
      "voids": 0,
      "units": -2.02,
-     "priced": 51
+     "priced": 51,
+     "books_expected": 17.3,
+     "books_n": 51,
+     "books_hits": 17
     },
     "props_likely": {
      "graded": 0,
@@ -2455,7 +2479,10 @@
      "pushes": 0,
      "voids": 0,
      "units": null,
-     "priced": 0
+     "priced": 0,
+     "books_expected": null,
+     "books_n": 0,
+     "books_hits": 0
     },
     "props_risky": {
      "graded": 0,
@@ -2464,7 +2491,10 @@
      "pushes": 0,
      "voids": 0,
      "units": null,
-     "priced": 0
+     "priced": 0,
+     "books_expected": null,
+     "books_n": 0,
+     "books_hits": 0
     }
    }
   }
