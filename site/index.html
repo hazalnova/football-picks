@@ -706,11 +706,35 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
     view.innerHTML = reportCard(d, view) + `<h2>Against the sportsbooks</h2>
       <p class="note">Graded from the pick log: each game uses the model's pick from before kickoff and the sportsbook line at that moment.</p>
       ${tiles}
+      ${lineMovesBlock(state.league)}
       <h2>By week</h2>
       <div class="scroll"><table class="data"><thead><tr><th>Week</th><th class="num">Games</th><th class="num">Winners</th><th class="num">Spread W–L–P</th><th class="num">O/U W–L–P</th>
         <th class="num">Spread miss</th><th class="num">Vegas miss</th><th class="num">Total miss</th><th class="num">Vegas miss</th></tr></thead><tbody>${weeks}</tbody></table></div>
       ${results}`;
     wireChart(view);
+  }
+
+  // Did the sportsbooks' line move toward the model after its pick? (Beating the closing line.)
+  function lineMovesBlock(league) {
+    const L = topFor(league), M = L && L.line_moves;
+    const college = league !== "NFL";
+    if (!M || M.empty || !M.spread) {
+      return college ? `<h2>Did the line move our way?</h2><p class="note">Tracking started in December 2026: each run now saves the latest line before kickoff, so this fills in as games finish.</p>` : "";
+    }
+    const row = (label, x) => !x || !x.games ? "" : `<tr><td>${label}</td><td class="num">${x.games}</td>
+        <td class="num"><b>${x.toward}</b></td><td class="num">${x.away}</td><td class="num">${x.unmoved}</td>
+        <td class="num">${x.toward + x.away ? pct(x.toward / (x.toward + x.away)) : "–"}</td>
+        <td class="num">${x.avg_points == null ? "–" : (x.avg_points > 0 ? "+" : x.avg_points < 0 ? "−" : "") + Math.abs(x.avg_points).toFixed(2)}</td></tr>`;
+    const rows = [["Spreads", M.spread.all], ["Spreads, model 3+ off", M.spread.gap3],
+                  ["Totals", M.total && M.total.all], ["Totals, model 3+ off", M.total && M.total.gap3]]
+      .map(([l, x]) => row(l, x)).join("");
+    return `<h2>Did the line move our way?</h2>
+      <p class="note">After the model's pick, did the sportsbooks' line move toward the model's number by kickoff? When it does more often than not,
+        the people setting the final line came around to the model, which is the best early sign a model knows something: it's much steadier than wins and losses.
+        The line is the one when the model first picked, and the closing line is ${college ? "the last one a run saw before kickoff" : "nflverse's closing line"}.
+        <b>Share toward</b> leaves out lines that didn't move; <b>points</b> is the average move toward the model (negative means away).</p>
+      <div class="scroll"><table class="data fit"><thead><tr><th>Games</th><th class="num">Graded</th><th class="num">Toward</th><th class="num">Away</th><th class="num">Didn't move</th><th class="num">Share toward</th><th class="num">Points</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>`;
   }
 
   function resultRow(r) {

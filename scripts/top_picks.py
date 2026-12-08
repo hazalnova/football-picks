@@ -20,6 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import line_moves
 import odds_api
 
 DATA = Path(__file__).resolve().parent.parent / "data"
@@ -380,6 +381,7 @@ def main():
             "last_week": {"week": earlier[-1] if earlier else None,
                           "lists": {k: [public(r) for r in last if r["list"] == k] for k in LISTS}},
             "record": {k: record([r for r in mine if r["list"] == k]) for k in LISTS},
+            "line_moves": line_moves.summary(DATA / LEAGUES[league]["log"], season),
         }
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(out, indent=1))

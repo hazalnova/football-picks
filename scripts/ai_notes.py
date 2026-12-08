@@ -267,6 +267,13 @@ def brief_for(league, app, top, lessons, ids):
             + (f", books expected {r['books_expected']} on {r['books_n']} with a price ({r['books_hits']} hit)" if r.get("books_expected") is not None else "")
             + (f", {r['units']:+.2f} units" if k == "value" and r["units"] is not None else "") for k, r in graded.items()))
 
+    moves = L.get("line_moves") or {}
+    if moves.get("spread"):
+        def mv(x):
+            return f"{x['toward']} toward, {x['away']} away, {x['unmoved']} unmoved of {x['games']} (avg {x['avg_points']:+} points)" if x and x["games"] else "none yet"
+        lines.append("LINE MOVEMENT AFTER THE MODEL'S PICK (did the closing line move toward the model's number? "
+                     "the steadiest sign of real skill): spreads " + mv(moves["spread"]["all"]) + "; spreads where the model was 3+ points off "
+                     + mv(moves["spread"]["gap3"]) + "; totals " + mv((moves.get("total") or {}).get("all")) + ".")
     tested = [c for c in read_json(APP / "situations.json", {}).get("checks", []) if c.get("league") == league and c.get("source") == "built in"]
     if tested:
         lines.append("\nSITUATIONS ALREADY TESTED ON PAST SEASONS (built in):")
