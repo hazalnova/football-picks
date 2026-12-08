@@ -528,6 +528,9 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
       ? `<div class="extra">QBs: ${esc(g.quarterbacks.away || "?")} (${esc(g.away)}) vs. ${esc(g.quarterbacks.home || "?")} (${esc(g.home)})</div>` : "";
     const notes = g.qb_notes ? [g.qb_notes.away, g.qb_notes.home].filter(Boolean) : [];
     const qbNotes = notes.length ? `<div class="extra">${esc(notes.join(" · "))}</div>` : "";
+    const out = g.missing ? ["away", "home"].filter((s) => (g.missing[s] || []).length)
+      .map((s) => `${g[s]} without ${g.missing[s].slice(0, 4).join(", ")}${g.missing[s].length > 4 ? ` and ${g.missing[s].length - 4} more` : ""}`) : [];
+    const outHtml = out.length ? `<div class="extra">Starters out: ${esc(out.join(" · "))}</div>` : "";
     const differs = g.status !== "final" && p != null && pv != null && (p >= 0.5) !== (pv >= 0.5) && g.fbs_vs_fbs !== false;
     const differsHtml = differs ? `<div class="differs"><span class="tag news">Differs from Vegas</span><span>The model favors ${esc(p >= 0.5 ? g.home : g.away)}, Vegas ${esc(pv >= 0.5 ? g.home : g.away)}. Check the news: when they disagree, Vegas's side has won more often.</span></div>` : "";
     const noLine = v.home_margin == null && v.total == null;
@@ -552,6 +555,7 @@ footer p { margin: 0 0 6px; max-width: 80ch; }
       ${gradedHtml}
       ${qbs}
       ${qbNotes}
+      ${outHtml}
       ${newsHtml}
     </article>`;
   }
