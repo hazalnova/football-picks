@@ -1,6 +1,6 @@
 {
  "kind": "top_picks",
- "updated": "2026-12-08T10:26-05:00",
+ "updated": "2026-12-08T10:31-05:00",
  "settings": {
   "list_size": 5,
   "props_per_stat": 2,
@@ -1703,6 +1703,40 @@
      "books_n": 67,
      "books_hits": 24
     }
+   },
+   "line_moves": {
+    "spread": {
+     "all": {
+      "games": 112,
+      "toward": 35,
+      "away": 25,
+      "unmoved": 52,
+      "avg_points": 0.15
+     },
+     "gap3": {
+      "games": 29,
+      "toward": 12,
+      "away": 1,
+      "unmoved": 16,
+      "avg_points": 0.72
+     }
+    },
+    "total": {
+     "all": {
+      "games": 110,
+      "toward": 41,
+      "away": 29,
+      "unmoved": 40,
+      "avg_points": 0.19
+     },
+     "gap3": {
+      "games": 25,
+      "toward": 6,
+      "away": 7,
+      "unmoved": 12,
+      "avg_points": -0.24
+     }
+    }
    }
   },
   "College": {
@@ -1725,10 +1759,10 @@
       "stat": null,
       "line": null,
       "chance": 0.546,
-      "vegas_chance": 0.5,
-      "price": -110,
+      "vegas_chance": 0.526,
+      "price": -122,
       "books": null,
-      "edge": 0.022,
+      "edge": -0.004,
       "result": null,
       "actual": null,
       "key": "College|likely|401862844|winner|away|||"
@@ -2254,6 +2288,11 @@
      "books_n": 0,
      "books_hits": 0
     }
+   },
+   "line_moves": {
+    "spread": null,
+    "total": null,
+    "empty": true
    }
   }
  }

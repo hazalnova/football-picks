@@ -1,6 +1,6 @@
 {
  "league": "College",
- "updated": "2026-12-07T18:09-05:00",
+ "updated": "2026-12-08T10:31-05:00",
  "season": 2026,
  "week": 15,
  "week_label": "Week 15",
@@ -29,11 +29,11 @@
    },
    "vegas": {
     "home_margin": -1.5,
-    "home_win": 0.5,
+    "home_win": 0.474,
     "total": 37.5,
     "over": 0.483,
-    "home_moneyline": -110.0,
-    "away_moneyline": -110.0
+    "home_moneyline": 102.0,
+    "away_moneyline": -122.0
    },
    "final": null
   }
