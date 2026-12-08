@@ -18,10 +18,27 @@
      "bet": "model_side_winner"
     },
     "test_result": {
-     "verdict": "couldn't test",
-     "note": "No game history from this run.",
-     "periods": null,
-     "tested": "2026-12-08T10:31-05:00"
+     "verdict": "doesn't hold up",
+     "note": "Won 43% in 2020\u20132025 when Vegas's chances said 44%, about what Vegas's own chances said, so there's no edge.",
+     "periods": [
+      {
+       "label": "2010\u20132019",
+       "games": 344,
+       "wins": 162,
+       "pushes": 0,
+       "rate": 0.471,
+       "vegas": 0.429
+      },
+      {
+       "label": "2020\u20132025",
+       "games": 215,
+       "wins": 93,
+       "pushes": 0,
+       "rate": 0.433,
+       "vegas": 0.436
+      }
+     ],
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -41,10 +58,25 @@
      "bet": "model_side_total"
     },
     "test_result": {
-     "verdict": "couldn't test",
-     "note": "No game history from this run.",
-     "periods": null,
-     "tested": "2026-12-08T10:31-05:00"
+     "verdict": "doesn't hold up",
+     "note": "Won 45.9% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+     "periods": [
+      {
+       "label": "2010\u20132019",
+       "games": 0,
+       "wins": 0,
+       "pushes": 0,
+       "rate": null
+      },
+      {
+       "label": "2020\u20132025",
+       "games": 170,
+       "wins": 78,
+       "pushes": 4,
+       "rate": 0.459
+      }
+     ],
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -85,10 +117,25 @@
      "bet": "model_side_spread"
     },
     "test_result": {
-     "verdict": "couldn't test",
-     "note": "No game history from this run.",
-     "periods": null,
-     "tested": "2026-12-08T10:31-05:00"
+     "verdict": "doesn't hold up",
+     "note": "Won 49.3% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+     "periods": [
+      {
+       "label": "2010\u20132019",
+       "games": 2594,
+       "wins": 1328,
+       "pushes": 76,
+       "rate": 0.512
+      },
+      {
+       "label": "2020\u20132025",
+       "games": 1660,
+       "wins": 818,
+       "pushes": 33,
+       "rate": 0.493
+      }
+     ],
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -113,10 +160,25 @@
      "bet": "model_side_spread"
     },
     "test_result": {
-     "verdict": "couldn't test",
-     "note": "No game history from this run.",
-     "periods": null,
-     "tested": "2026-12-08T10:31-05:00"
+     "verdict": "holds up",
+     "note": "Won 56.6% in 2020\u20132025, above the 52.4% break-even. The 2010\u20132019 result is flattering, because the model was fit on those years.",
+     "periods": [
+      {
+       "label": "2010\u20132019",
+       "games": 196,
+       "wins": 107,
+       "pushes": 5,
+       "rate": 0.546
+      },
+      {
+       "label": "2020\u20132025",
+       "games": 159,
+       "wins": 90,
+       "pushes": 2,
+       "rate": 0.566
+      }
+     ],
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -163,7 +225,7 @@
        "rate": 0.514
       }
      ],
-     "tested": "2026-12-08T10:31-05:00"
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -201,7 +263,7 @@
        "rate": 0.496
       }
      ],
-     "tested": "2026-12-08T10:31-05:00"
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -248,7 +310,7 @@
        "vegas": 0.413
       }
      ],
-     "tested": "2026-12-08T10:31-05:00"
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -300,7 +362,7 @@
        "rate": 0.504
       }
      ],
-     "tested": "2026-12-08T10:31-05:00"
+     "tested": "2026-12-08T11:56-05:00"
     }
    },
    {
@@ -343,10 +405,10 @@
        "rate": 0.47
       }
      ],
-     "tested": "2026-12-08T10:31-05:00"
+     "tested": "2026-12-08T11:56-05:00"
     }
    }
   ]
  },
- "updated": "2026-12-08T10:31-05:00"
+ "updated": "2026-12-08T11:56-05:00"
 }

@@ -1,6 +1,6 @@
 {
  "kind": "situations",
- "updated": "2026-12-08T10:31-05:00",
+ "updated": "2026-12-08T11:56-05:00",
  "break_even": 0.524,
  "checks": [
   {
@@ -10,8 +10,26 @@
    "source": "built in",
    "conditions": "The model and Vegas favor different teams",
    "bet": "The team the model favors, to win",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 43% in 2020\u20132025 when Vegas's chances said 44%, about what Vegas's own chances said, so there's no edge.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 344,
+     "wins": 162,
+     "pushes": 0,
+     "rate": 0.471,
+     "vegas": 0.429
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 215,
+     "wins": 93,
+     "pushes": 0,
+     "rate": 0.433,
+     "vegas": 0.436
+    }
+   ]
   },
   {
    "id": "30956be94f",
@@ -48,8 +66,24 @@
    "source": "built in",
    "conditions": "Points between the model's spread and Vegas's >= 3",
    "bet": "The model's side against the spread",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 50.8% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 683,
+     "wins": 383,
+     "pushes": 15,
+     "rate": 0.561
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 496,
+     "wins": 252,
+     "pushes": 5,
+     "rate": 0.508
+    }
+   ]
   },
   {
    "id": "1f3289e173",
@@ -84,8 +118,24 @@
    "source": "built in",
    "conditions": "Points between the model's total and Vegas's >= 4",
    "bet": "The model's side of the total",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 45.9% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 0,
+     "wins": 0,
+     "pushes": 0,
+     "rate": null
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 170,
+     "wins": 78,
+     "pushes": 4,
+     "rate": 0.459
+    }
+   ]
   },
   {
    "id": "6cff728756",
@@ -120,8 +170,26 @@
    "source": "AI lesson",
    "conditions": "The model and Vegas favor different teams",
    "bet": "The team the model favors, to win",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 43% in 2020\u20132025 when Vegas's chances said 44%, about what Vegas's own chances said, so there's no edge.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 344,
+     "wins": 162,
+     "pushes": 0,
+     "rate": 0.471,
+     "vegas": 0.429
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 215,
+     "wins": 93,
+     "pushes": 0,
+     "rate": 0.433,
+     "vegas": 0.436
+    }
+   ]
   },
   {
    "id": "43acfa8559",
@@ -130,8 +198,24 @@
    "source": "AI lesson",
    "conditions": "Points between the model's total and Vegas's >= 4",
    "bet": "The model's side of the total",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 45.9% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 0,
+     "wins": 0,
+     "pushes": 0,
+     "rate": null
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 170,
+     "wins": 78,
+     "pushes": 4,
+     "rate": 0.459
+    }
+   ]
   },
   {
    "id": "957d171db0",
@@ -140,8 +224,24 @@
    "source": "AI lesson",
    "conditions": "Points between the model's spread and Vegas's >= 0",
    "bet": "The model's side against the spread",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "doesn't hold up",
+   "note": "Won 49.3% in 2020\u20132025; it needs about 54.5% to beat the 52.4% break-even with room to spare.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 2594,
+     "wins": 1328,
+     "pushes": 76,
+     "rate": 0.512
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 1660,
+     "wins": 818,
+     "pushes": 33,
+     "rate": 0.493
+    }
+   ]
   },
   {
    "id": "d83a0b5c15",
@@ -150,8 +250,24 @@
    "source": "AI lesson",
    "conditions": "A team starts a different QB than last game (NFL); Points between the model's spread and Vegas's >= 3",
    "bet": "The model's side against the spread",
-   "verdict": "couldn't test",
-   "note": "No game history from this run."
+   "verdict": "holds up",
+   "note": "Won 56.6% in 2020\u20132025, above the 52.4% break-even. The 2010\u20132019 result is flattering, because the model was fit on those years.",
+   "periods": [
+    {
+     "label": "2010\u20132019",
+     "games": 196,
+     "wins": 107,
+     "pushes": 5,
+     "rate": 0.546
+    },
+    {
+     "label": "2020\u20132025",
+     "games": 159,
+     "wins": 90,
+     "pushes": 2,
+     "rate": 0.566
+    }
+   ]
   },
   {
    "id": "b699823efb",
