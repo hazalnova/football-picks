@@ -1,11 +1,11 @@
 {
  "league": "NFL",
- "updated": "2026-12-08T10:14-05:00",
+ "updated": "2026-12-08T10:26-05:00",
  "season": 2026,
  "week": 14,
  "week_label": "Week 14",
  "models": {
-  "margin": "elo_qb_rest_v1",
+  "margin": "elo_qb_inj_v2",
   "totals": "totals_v1",
   "props": "long_memory",
   "cover": "cover_chance_v1"
@@ -21,11 +21,11 @@
    "home_name": "New England Patriots",
    "neutral": false,
    "model": {
-    "home_margin": -2.1,
-    "home_win": 0.438,
+    "home_margin": -2.0,
+    "home_win": 0.439,
     "total": 40.4,
     "over": 0.5,
-    "home_cover": 0.509
+    "home_cover": 0.516
    },
    "vegas": {
     "home_margin": -5.5,
@@ -43,6 +43,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -55,11 +59,11 @@
    "home_name": "Cleveland Browns",
    "neutral": false,
    "model": {
-    "home_margin": 4.6,
-    "home_win": 0.636,
+    "home_margin": 3.9,
+    "home_win": 0.614,
     "total": 38.6,
     "over": 0.509,
-    "home_cover": 0.49
+    "home_cover": 0.484
    },
    "vegas": {
     "home_margin": 4.5,
@@ -77,6 +81,12 @@
     "away": "Andy Dalton starts (Penix out)",
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": [
+     "Carson Schwesinger (LB)"
+    ]
+   },
    "final": null
   },
   {
@@ -89,11 +99,11 @@
    "home_name": "Miami Dolphins",
    "neutral": false,
    "model": {
-    "home_margin": -14.9,
-    "home_win": 0.133,
+    "home_margin": -14.2,
+    "home_win": 0.143,
     "total": 40.1,
     "over": 0.467,
-    "home_cover": 0.499
+    "home_cover": 0.507
    },
    "vegas": {
     "home_margin": -16.5,
@@ -111,6 +121,12 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [
+     "Colston Loveland (TE)"
+    ],
+    "home": []
+   },
    "final": null
   },
   {
@@ -123,19 +139,19 @@
    "home_name": "New York Jets",
    "neutral": false,
    "model": {
-    "home_margin": -5.2,
-    "home_win": 0.349,
+    "home_margin": -5.1,
+    "home_win": 0.351,
     "total": 44.3,
     "over": 0.506,
-    "home_cover": 0.476
+    "home_cover": 0.473
    },
    "vegas": {
     "home_margin": -3.0,
-    "home_win": 0.386,
+    "home_win": 0.391,
     "total": 42.5,
     "over": 0.51,
-    "home_moneyline": 149,
-    "away_moneyline": -177
+    "home_moneyline": 146,
+    "away_moneyline": -173
    },
    "quarterbacks": {
     "away": "Bo Nix",
@@ -144,6 +160,10 @@
    "qb_notes": {
     "away": null,
     "home": null
+   },
+   "missing": {
+    "away": [],
+    "home": []
    },
    "final": null
   },
@@ -157,8 +177,8 @@
    "home_name": "Washington Commanders",
    "neutral": false,
    "model": {
-    "home_margin": -0.3,
-    "home_win": 0.492,
+    "home_margin": -0.8,
+    "home_win": 0.476,
     "total": 45.0,
     "over": 0.496,
     "home_cover": 0.502
@@ -179,6 +199,12 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": [
+     "Antonio Williams (WR)"
+    ]
+   },
    "final": null
   },
   {
@@ -191,11 +217,11 @@
    "home_name": "Philadelphia Eagles",
    "neutral": false,
    "model": {
-    "home_margin": 1.7,
-    "home_win": 0.551,
+    "home_margin": 1.8,
+    "home_win": 0.553,
     "total": 42.4,
     "over": 0.5,
-    "home_cover": 0.482
+    "home_cover": 0.479
    },
    "vegas": {
     "home_margin": 3.0,
@@ -213,6 +239,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -225,11 +255,11 @@
    "home_name": "Cincinnati Bengals",
    "neutral": false,
    "model": {
-    "home_margin": -0.6,
-    "home_win": 0.483,
+    "home_margin": -0.5,
+    "home_win": 0.485,
     "total": 46.3,
     "over": 0.484,
-    "home_cover": 0.503
+    "home_cover": 0.508
    },
    "vegas": {
     "home_margin": -3.0,
@@ -247,6 +277,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -260,10 +294,10 @@
    "neutral": false,
    "model": {
     "home_margin": 6.9,
-    "home_win": 0.698,
+    "home_win": 0.696,
     "total": 44.5,
     "over": 0.485,
-    "home_cover": 0.497
+    "home_cover": 0.5
    },
    "vegas": {
     "home_margin": 5.5,
@@ -281,6 +315,10 @@
     "away": "Spencer Rattler starts (Shough out)",
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -294,10 +332,10 @@
    "neutral": false,
    "model": {
     "home_margin": 1.5,
-    "home_win": 0.546,
+    "home_win": 0.545,
     "total": 43.2,
     "over": 0.49,
-    "home_cover": 0.483
+    "home_cover": 0.481
    },
    "vegas": {
     "home_margin": 2.5,
@@ -315,6 +353,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -327,11 +369,11 @@
    "home_name": "Detroit Lions",
    "neutral": false,
    "model": {
-    "home_margin": 15.3,
-    "home_win": 0.874,
+    "home_margin": 15.1,
+    "home_win": 0.872,
     "total": 48.7,
     "over": 0.448,
-    "home_cover": 0.529
+    "home_cover": 0.54
    },
    "vegas": {
     "home_margin": 8.5,
@@ -349,6 +391,14 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [
+     "Chimere Dike (WR)"
+    ],
+    "home": [
+     "Malcolm Rodriguez (LB)"
+    ]
+   },
    "final": null
   },
   {
@@ -361,11 +411,11 @@
    "home_name": "Las Vegas Raiders",
    "neutral": false,
    "model": {
-    "home_margin": 5.7,
-    "home_win": 0.665,
+    "home_margin": 5.6,
+    "home_win": 0.662,
     "total": 43.3,
     "over": 0.491,
-    "home_cover": 0.502
+    "home_cover": 0.505
    },
    "vegas": {
     "home_margin": 3.5,
@@ -383,6 +433,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -396,10 +450,10 @@
    "neutral": false,
    "model": {
     "home_margin": 6.8,
-    "home_win": 0.694,
+    "home_win": 0.696,
     "total": 48.3,
     "over": 0.506,
-    "home_cover": 0.496
+    "home_cover": 0.499
    },
    "vegas": {
     "home_margin": 5.5,
@@ -417,6 +471,14 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [
+     "Bill Murray (OL)"
+    ],
+    "home": [
+     "Malik Mustapha (DB)"
+    ]
+   },
    "final": null
   },
   {
@@ -429,8 +491,8 @@
    "home_name": "Seattle Seahawks",
    "neutral": false,
    "model": {
-    "home_margin": 7.2,
-    "home_win": 0.704,
+    "home_margin": 7.1,
+    "home_win": 0.702,
     "total": 40.4,
     "over": 0.492,
     "home_cover": 0.49
@@ -451,6 +513,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -463,11 +529,11 @@
    "home_name": "Green Bay Packers",
    "neutral": false,
    "model": {
-    "home_margin": -3.5,
-    "home_win": 0.396,
+    "home_margin": -3.4,
+    "home_win": 0.399,
     "total": 47.9,
     "over": 0.481,
-    "home_cover": 0.483
+    "home_cover": 0.482
    },
    "vegas": {
     "home_margin": -2.5,
@@ -485,6 +551,10 @@
     "away": null,
     "home": null
    },
+   "missing": {
+    "away": [],
+    "home": []
+   },
    "final": null
   },
   {
@@ -497,19 +567,19 @@
    "home_name": "Jacksonville Jaguars",
    "neutral": false,
    "model": {
-    "home_margin": 3.9,
-    "home_win": 0.616,
+    "home_margin": 3.4,
+    "home_win": 0.601,
     "total": 41.5,
     "over": 0.5,
-    "home_cover": 0.474
+    "home_cover": 0.465
    },
    "vegas": {
     "home_margin": 6.5,
-    "home_win": 0.705,
+    "home_win": 0.694,
     "total": 40.5,
-    "over": 0.511,
-    "home_moneyline": -276,
-    "away_moneyline": 226
+    "over": 0.495,
+    "home_moneyline": -260,
+    "away_moneyline": 214
    },
    "quarterbacks": {
     "away": "Mason Rudolph",
@@ -518,6 +588,12 @@
    "qb_notes": {
     "away": null,
     "home": null
+   },
+   "missing": {
+    "away": [],
+    "home": [
+     "Walker Little (OL)"
+    ]
    },
    "final": null
   }
@@ -11398,9 +11474,9 @@
    }
   ],
   "always_under": {
-   "props": 1888,
-   "wins": 989,
-   "rate": 0.524
+   "props": 1905,
+   "wins": 1000,
+   "rate": 0.525
   },
   "promote_min": 400,
   "promote_margin": 0.02,
@@ -11408,9 +11484,9 @@
    {
     "variant": "props_v1",
     "about": "Older games fade 15% a game, and last season counts for 60% at the start of this one.",
-    "props": 1888,
-    "wins": 1012,
-    "rate": 0.536,
+    "props": 1905,
+    "wins": 1024,
+    "rate": 0.538,
     "miss": 18.9,
     "test_miss": 18.1,
     "test_log_loss": 0.6695,
@@ -11419,9 +11495,9 @@
    {
     "variant": "this_season",
     "about": "Each player starts the season from his position's average, not last season.",
-    "props": 1888,
-    "wins": 1004,
-    "rate": 0.532,
+    "props": 1905,
+    "wins": 1016,
+    "rate": 0.533,
     "miss": 19.1,
     "test_miss": 18.66,
     "test_log_loss": 0.6627,
@@ -11430,9 +11506,9 @@
    {
     "variant": "fast_fade",
     "about": "Older games fade 30% a game, and last season counts for 30%.",
-    "props": 1888,
-    "wins": 990,
-    "rate": 0.524,
+    "props": 1905,
+    "wins": 1001,
+    "rate": 0.525,
     "miss": 19.1,
     "test_miss": 18.46,
     "test_log_loss": 0.6626,
@@ -11441,10 +11517,10 @@
    {
     "variant": "long_memory",
     "about": "Older games fade 8% a game, and last season counts for 70%.",
-    "props": 1888,
-    "wins": 1027,
-    "rate": 0.544,
-    "miss": 18.8,
+    "props": 1905,
+    "wins": 1039,
+    "rate": 0.545,
+    "miss": 18.9,
     "test_miss": 17.91,
     "test_log_loss": 0.6694,
     "live": true
@@ -14656,52 +14732,52 @@
     "vegas_said": 0.437
    },
    "benchmark": {
-    "games": 219,
-    "model_won": 95,
-    "rate": 0.434,
-    "model_said": 0.546,
-    "vegas_said": 0.433
+    "games": 215,
+    "model_won": 93,
+    "rate": 0.433,
+    "model_said": 0.545,
+    "vegas_said": 0.436
    }
   },
   "benchmark": {
    "seasons": "2020\u20132025",
    "games": 1693,
    "winners": 0.648,
-   "brier": 0.219,
-   "margin_miss": 10.1,
+   "brier": 0.218,
+   "margin_miss": 10.0,
    "total_miss": 10.5,
    "vegas_margin_miss": 9.8,
    "vegas_total_miss": 10.3,
    "calibration": [
     {
      "label": "50\u201360%",
-     "games": 696,
-     "predicted": 0.547,
-     "actual": 0.568
+     "games": 690,
+     "predicted": 0.548,
+     "actual": 0.546
     },
     {
      "label": "60\u201370%",
-     "games": 526,
-     "predicted": 0.648,
-     "actual": 0.643
+     "games": 511,
+     "predicted": 0.649,
+     "actual": 0.673
     },
     {
      "label": "70\u201380%",
-     "games": 336,
+     "games": 340,
      "predicted": 0.744,
-     "actual": 0.75
+     "actual": 0.721
     },
     {
      "label": "80\u201390%",
-     "games": 116,
-     "predicted": 0.84,
-     "actual": 0.836
+     "games": 128,
+     "predicted": 0.839,
+     "actual": 0.867
     },
     {
      "label": "90%+",
-     "games": 14,
-     "predicted": 0.916,
-     "actual": 0.857
+     "games": 19,
+     "predicted": 0.919,
+     "actual": 0.895
     }
    ]
   },
